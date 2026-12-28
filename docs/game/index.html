@@ -146,18 +146,21 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div class="gq">
-  <canvas id="grant-quest" width="768" height="416" tabindex="0" role="img" aria-label="Grant Quest, a jump-and-run game. Press Enter to start, use the arrow keys to move, Space to jump, and F to throw food."></canvas>
-  <div class="gq-pad">
-    <button type="button" data-gq="l" aria-label="Move left">◀</button>
-    <button type="button" data-gq="r" aria-label="Move right">▶</button>
-    <button type="button" data-gq="f" aria-label="Throw free food" disabled="">Throw</button>
-    <button type="button" data-gq="j" class="gq-jump" aria-label="Jump">Jump</button>
+  <div class="gq-stage" id="gq-stage">
+    <div class="gq-screen">
+      <canvas id="grant-quest" width="768" height="416" tabindex="0" role="img" aria-label="Grant Quest, a jump-and-run game. Press Enter to start, use the arrow keys to move, Space to jump, and F to throw food. On a touchscreen, hold left or right of the scientist to walk, and tap with a second finger or swipe up to jump."></canvas>
+      <button type="button" id="gq-throw" class="gq-float" aria-label="Throw free food" hidden="">Throw</button>
+      <button type="button" id="gq-pause" class="gq-float" aria-label="Pause" hidden="">II</button>
+      <button type="button" id="gq-exit" class="gq-float" aria-label="Leave fullscreen">✕</button>
+    </div>
   </div>
   <p class="gq-help">
-    <span><kbd>←</kbd> <kbd>→</kbd> move</span>
-    <span><kbd>Space</kbd> jump (hold to jump higher)</span>
-    <span><kbd>F</kbd> throw free food (if any)</span>
-    <span><kbd>P</kbd> pause</span>
+    <span class="gq-keys"><kbd>←</kbd> <kbd>→</kbd> move</span>
+    <span class="gq-keys"><kbd>Space</kbd> jump (hold to jump higher)</span>
+    <span class="gq-keys"><kbd>F</kbd> throw free food (if any)</span>
+    <span class="gq-keys"><kbd>P</kbd> pause</span>
+    <span class="gq-thumbs">Hold left or right of the scientist to walk. Tap with a second finger or swipe up to jump.</span>
+    <button type="button" id="gq-full">Fullscreen</button>
     <button type="button" id="gq-mute" aria-pressed="false">Sound: on</button>
   </p>
   <div class="gq-panels">
@@ -196,7 +199,7 @@ ul.task-list li input[type="checkbox"] {
   <p id="gq-status" class="visually-hidden" role="status"></p>
 </div>
 <script src="game.js"></script>
-<p><strong>Hints:</strong> Tenure is reserved for highly productive scientists. Coffee restores motivation and makes you bigger and temporarily invincible, as in real life. Free food is rare. If you find some, throw it at your problems with <kbd>F</kbd>.</p>
+<p><strong>Hints:</strong> Tenure is reserved for highly productive scientists. Coffee restores motivation and makes you bigger and temporarily invincible, as in real life. Free food is rare. If you find some, throw it at your problems<span class="gq-keys"> with <kbd>F</kbd></span>.</p>
 <p><em>Any resemblance to actual reviewers, living or on sabbatical, is purely coincidental.</em></p>
 
 

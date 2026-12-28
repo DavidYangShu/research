@@ -260,7 +260,7 @@
       pop(s, o.x - 10, o.y - 30, 'COFFEE! Supersized!', '#ffd9a0');
     } else {
       s.p.food = AMMO; s.sounds.push('coffee');
-      pop(s, o.x - 10, o.y - 30, 'FREE FOOD! Press F to throw!', '#ffd9a0');
+      pop(s, o.x - 10, o.y - 30, 'FREE FOOD! Throw it!', '#ffd9a0');
     }
   }
 
@@ -841,7 +841,22 @@
     g.restore();
   }
 
-  function drawWorld(g, s, cam, look) {
+  const camera = s => Math.max(0, Math.min(COLS * T - W, s.p.x + s.p.w / 2 - W * 0.42));
+
+  // Touch controls, explained during the first seconds of a game
+  function drawTouchHint(g, s, cam) {
+    const x = s.p.x + s.p.w / 2 - cam, fade = Math.min(1, (420 - s.t) / 60);
+    const panel = (a, b, text, arrow) => {
+      const w = Math.max(b - a, 0), mid = a + w / 2;
+      g.globalAlpha = 0.16 * fade; box(g, '#ffffff', a, 150, w, H - 150); g.globalAlpha = fade;
+      label(g, arrow, mid, 218, 40, '#fff', 'center'); if (w > 110) label(g, text, mid, 256, 14, '#fff', 'center');
+    };
+    panel(4, x - 26, 'Hold to walk', '\u2190'); panel(x + 26, W - 4, 'Hold to walk', '\u2192');
+    label(g, 'Jump: second finger, or swipe up', W / 2 + 60, 172, 17, '#fff3a8', 'center');
+    g.globalAlpha = 1;
+  }
+
+  function drawWorld(g, s, cam, look, touch) {
     const c0 = Math.floor(cam / T), c1 = c0 + W / T + 1;
     g.save();
     g.translate(-Math.round(cam), 0);
@@ -850,7 +865,8 @@
       box(g, 'rgba(20,10,30,.55)', p * T, FLOOR * T, 3 * T, 2 * T);
       label(g, ZONES[zoneAt(p)].gap, (p + 1.5) * T, 12.3 * T, 11, '#ff9d8f', 'center', false);
     }
-    for (const [c, text] of SIGNS) if (c >= c0 - 5 && c <= c1 + 5) {
+    for (const [c, sign] of SIGNS) if (c >= c0 - 5 && c <= c1 + 5) {
+      const text = touch && c === 3 ? 'Thumbs ready?' : sign;
       g.font = `bold 11px ${FONT}`;
       const w = g.measureText(text).width + 14, x = c * T + 16;
       box(g, '#7a5236', x - 2, 9.4 * T, 5, 1.6 * T); box(g, '#5f3e28', x - w / 2 - 2, 8.7 * T - 2, w + 4, 24); box(g, '#e9cfa3', x - w / 2, 8.7 * T, w, 20);
@@ -894,7 +910,7 @@
     g.restore();
   }
 
-  function drawHud(g, s) {
+  function drawHud(g, s, touch) {
     box(g, 'rgba(25,20,35,.55)', 0, 0, W, 30);
     drawPaperIcon(g, 10, 6);
     const chance = years(s) < TENURE_YEARS, goal = s.got >= NEED && chance ? TENURE_PAPERS : NEED;
@@ -907,7 +923,7 @@
     if (s.p.food > 0) {
       box(g, 'rgba(25,20,35,.55)', 10, 36, 176, 24);
       drawSnack(g, { x: 16, y: 40, t: 0, vx: 1, kind: 'pizza' });
-      label(g, `Free food x${s.p.food}  [F]`, 40, 49, 13, '#ffd9a0', 'left', false);
+      label(g, `Free food x${s.p.food}${touch ? '' : '  [F]'}`, 40, 49, 13, '#ffd9a0', 'left', false);
     }
     if (s.banner > 170) {
       g.globalAlpha = Math.min(1, (s.banner - 170) / 40);
@@ -977,14 +993,15 @@
   }
 
   function render(g, s, view) {
-    const cam = Math.max(0, Math.min(COLS * T - W, s.p.x + s.p.w / 2 - W * 0.42));
+    const cam = camera(s);
     g.save();
     if (s.shake > 0 && !(view && view.calm)) g.translate(Math.sin(s.t * 2) * s.shake / 3, 0);
     drawBackground(g, s, cam);
-    drawWorld(g, s, cam, view && view.look);
+    drawWorld(g, s, cam, view && view.look, view && view.touch);
     g.restore();
     const screen = view ? view.screen : 'play';
-    if (screen !== 'title') drawHud(g, s);
+    if (screen !== 'title') drawHud(g, s, view && view.touch);
+    if (view && view.touch && screen === 'play' && s.mode === 'play' && s.t < 420) drawTouchHint(g, s, cam);
     const go = view && view.touch ? 'Tap the game' : 'Press Enter or click';
     if (screen === 'title') drawPanel(g, 'GRANT QUEST', [
       'You are a scientist. Funding has run out.', '',
@@ -1089,7 +1106,7 @@
     showBoard();
     if (el('gq-clear')) el('gq-clear').addEventListener('click', () => { if (confirm('Delete all highscores in this browser?')) { save('gq-scores', []); showBoard(); } });
 
-    const toss = document.querySelector('[data-gq="f"]');
+    const stage = el('gq-stage') || canvas, toss = el('gq-throw'), hold = el('gq-pause'), leave = el('gq-exit'), full = el('gq-full');
     let s = fresh(), audio = null, sound = true, last = 0, acc = 0, ended = 0;
 
     const TUNES = {
@@ -1109,7 +1126,81 @@
       }
     }
     const tell = text => { if (status) status.textContent = text; };
-    const release = () => { inp.l = inp.r = inp.j = inp.f = false; };
+    const release = () => { inp.l = inp.r = inp.j = inp.f = false; fingers.clear(); pulse = 0; edge = false; };
+    const running = () => view.screen === 'play' && s.mode === 'play';
+
+    // Fullscreen. Where the browser does not offer it (iPhone), the game fills the window instead.
+    // On a phone held upright, the picture is turned by the stylesheet so that it is always landscape.
+    let native = false, calmUntil = 0;
+    const PORTRAIT = matchMedia('(orientation: portrait) and (pointer: coarse)');
+    const isFull = () => stage.classList.contains('gq-full'), turned = () => isFull() && PORTRAIT.matches;
+    function enterFull() {
+      if (isFull()) return;
+      stage.classList.add('gq-full'); document.documentElement.classList.add('gq-lock');
+      calmUntil = performance.now() + 900; // entering fullscreen may briefly take the focus away
+      const ask = stage.requestFullscreen || stage.webkitRequestFullscreen;
+      if (!ask) return;
+      Promise.resolve().then(() => ask.call(stage, { navigationUI: 'hide' })).then(() => {
+        native = !!(document.fullscreenElement || document.webkitFullscreenElement);
+        if (native && view.touch && screen.orientation && screen.orientation.lock) return screen.orientation.lock('landscape');
+      }).catch(() => { /* the window-filling version stays */ });
+    }
+    function exitFull() {
+      if (!isFull()) return;
+      stage.classList.remove('gq-full'); document.documentElement.classList.remove('gq-lock');
+      view.inPage = true; // respect the choice, do not reopen it on the next start
+      pause();
+      if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+      else if (document.webkitFullscreenElement) document.webkitExitFullscreen();
+      native = false;
+    }
+    for (const n of ['fullscreenchange', 'webkitfullscreenchange']) document.addEventListener(n, () => { if (native && !document.fullscreenElement && !document.webkitFullscreenElement) exitFull(); });
+
+    // Touch: the first finger walks towards its side of the scientist. A second finger, a swipe up,
+    // or a tap on the scientist jumps. Holding a jump finger jumps higher.
+    const fingers = new Map();
+    let pulse = 0, edge = false, idle = 0;
+    function place(f) { // position on the canvas in game units
+      const r = canvas.getBoundingClientRect();
+      return turned() ? { x: (f.y - r.top) / r.height * W, y: (r.right - f.x) / r.width * H } : { x: (f.x - r.left) / r.width * W, y: (f.y - r.top) / r.height * H };
+    }
+    const height = f => (turned() ? -f.x : f.y);
+    const avatarX = () => s.p.x + s.p.w / 2 - camera(s);
+    function jumpNow(frames) { pulse = Math.max(pulse, frames); edge = true; }
+    function touchInput() {
+      let walker = null, jumper = null;
+      for (const f of fingers.values()) { if (f.walk) walker = walker || f; else jumper = f; }
+      if (walker || !jumper || jumper.tap) idle = 0;
+      else if (++idle > 9) { jumper.walk = true; jumper.low = height(jumper); walker = jumper; jumper = null; idle = 0; } // changing thumbs
+      const out = { l: inp.l, r: inp.r, f: inp.f, j: inp.j || !!jumper || pulse > 0 };
+      if (walker) {
+        const dx = place(walker).x - avatarX(), y = height(walker);
+        if (dx > 18) out.r = true; else if (dx < -18) out.l = true;
+        walker.low = y > walker.low ? y : walker.low + (y - walker.low) * 0.12;
+        if (walker.low - y > 22 && !walker.up) { walker.up = true; jumpNow(18); out.j = true; }
+        else if (walker.low - y < 5) walker.up = false;
+      }
+      if (edge && s.held) out.j = false; // let go for one frame, so that a new tap counts as a new jump
+      edge = false;
+      if (pulse > 0) pulse--;
+      return out;
+    }
+    stage.addEventListener('pointerdown', e => {
+      if (e.pointerType === 'mouse' || e.target.closest('button')) return;
+      view.touch = true;
+      if (!running()) return;
+      const f = { x: e.clientX, y: e.clientY, walk: false, tap: false, up: false };
+      const other = [...fingers.values()].some(q => q.walk), at = place(f);
+      f.tap = !other && Math.abs(at.x - avatarX()) < 26 && Math.abs(at.y - s.p.y - s.p.h / 2) < 45;
+      f.walk = !other && !f.tap; f.low = height(f);
+      if (!f.walk) jumpNow(5);
+      fingers.set(e.pointerId, f);
+    });
+    window.addEventListener('pointermove', e => { const f = fingers.get(e.pointerId); if (f) { f.x = e.clientX; f.y = e.clientY; } });
+    for (const n of ['pointerup', 'pointercancel']) window.addEventListener(n, e => fingers.delete(e.pointerId));
+    // No scrolling, zooming, or text selection while playing
+    stage.addEventListener('touchstart', e => { if (running() && !e.target.closest('button')) e.preventDefault(); }, { passive: false });
+    stage.addEventListener('contextmenu', e => { if (view.touch) e.preventDefault(); });
 
     function advance() { // start, resume, or restart
       if (view.screen === 'play' && s.mode === 'play') return;
@@ -1133,20 +1224,26 @@
       if (e.code === 'KeyM') toggle();
     });
     canvas.addEventListener('keyup', e => { e.stopPropagation(); if (KEYS[e.code]) { e.preventDefault(); inp[KEYS[e.code]] = false; } });
-    canvas.addEventListener('click', () => { canvas.focus({ preventScroll: true }); advance(); });
+    stage.addEventListener('click', e => {
+      if (e.target.closest('button')) return;
+      if (view.touch && !view.inPage && !running()) enterFull();
+      canvas.focus({ preventScroll: true }); advance();
+    });
+    if (full) full.addEventListener('pointerdown', e => e.preventDefault()); // keeps the focus, so a running game goes on
+    if (full) full.addEventListener('mousedown', e => e.preventDefault());
+    if (full) full.addEventListener('click', () => { enterFull(); canvas.focus({ preventScroll: true }); });
+    if (leave) leave.addEventListener('click', exitFull);
+    if (hold) hold.addEventListener('click', () => { if (running()) pause(); else advance(); });
+    if (toss) {
+      toss.addEventListener('pointerdown', e => { e.preventDefault(); inp.f = true; });
+      for (const n of ['pointerup', 'pointercancel', 'pointerleave']) toss.addEventListener(n, () => { inp.f = false; });
+    }
     canvas.addEventListener('blur', () => { if (!view.touch) pause(); });
-    window.addEventListener('blur', pause);
+    window.addEventListener('blur', () => { if (performance.now() > calmUntil) pause(); });
     document.addEventListener('visibilitychange', () => { if (document.hidden) pause(); });
 
     function toggle() { sound = !sound; if (mute) { mute.textContent = sound ? 'Sound: on' : 'Sound: off'; mute.setAttribute('aria-pressed', String(!sound)); } }
     if (mute) { mute.addEventListener('pointerdown', e => e.preventDefault()); mute.addEventListener('click', toggle); }
-
-    for (const b of document.querySelectorAll('[data-gq]')) {
-      const k = b.dataset.gq;
-      b.addEventListener('pointerdown', e => { e.preventDefault(); view.touch = true; if (view.screen !== 'play' || s.mode !== 'play') advance(); else inp[k] = true; });
-      for (const n of ['pointerup', 'pointercancel', 'pointerleave']) b.addEventListener(n, () => { inp[k] = false; });
-      b.addEventListener('contextmenu', e => e.preventDefault());
-    }
 
     function frame(now) {
       const dt = Math.min(100, now - last || 0);
@@ -1155,13 +1252,15 @@
         acc += dt;
         while (acc >= 1000 / 60 && s.mode === 'play') {
           acc -= 1000 / 60;
-          step(s, inp);
+          step(s, touchInput());
           for (const n of s.sounds) play(n);
         }
         if (s.mode !== 'play') { ended = performance.now(); acc = 0; record(); tell(tenured(s) ? `Tenured with ${s.got} manuscripts.` : s.mode === 'win' ? `Grant awarded with ${s.got} manuscripts.` : 'Burnout. Game over.'); }
       } else if (view.screen === 'title') s.t++;
-      if (toss) toss.disabled = !(s.p.food > 0);
-      const k = Math.min(3, Math.max(1, canvas.clientWidth * (window.devicePixelRatio || 1) / W));
+      stage.classList.toggle('gq-live', running()); stage.classList.toggle('gq-touch', view.touch);
+      if (toss && toss.hidden !== !(running() && view.touch && s.p.food > 0)) { toss.hidden = !toss.hidden; inp.f = false; }
+      if (hold && hold.hidden !== !(running() && view.touch)) hold.hidden = !hold.hidden;
+      const k = Math.min(view.touch ? 2 : 3, Math.max(1, canvas.clientWidth * (window.devicePixelRatio || 1) / W));
       const w = Math.round(W * k), h = Math.round(H * k);
       if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
       g.setTransform(w / W, 0, 0, h / H, 0, 0);
@@ -1170,5 +1269,5 @@
     }
     requestAnimationFrame(frame);
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
+  if (document.readyState === 'loading' && !document.getElementById('grant-quest')) document.addEventListener('DOMContentLoaded', boot); else boot();
 })();

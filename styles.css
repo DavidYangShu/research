@@ -79,28 +79,107 @@
   touch-action: manipulation;
 }
 
-.gq-pad {
-  display: none;
-  gap: 0.75rem;
-  margin-top: 0.75rem;
-}
-
-.gq-pad button {
-  flex: 1;
-  min-height: 4rem;
-  border: 0;
-  border-radius: 8px;
-  background: #33415c;
-  color: #fff;
-  font-size: 1.25rem;
-  touch-action: none;
+/* The stage holds the picture and the touch buttons, in the page or in fullscreen */
+.gq-screen {
+  position: relative;
   user-select: none;
   -webkit-user-select: none;
+  -webkit-touch-callout: none;
 }
 
-.gq-pad .gq-jump {
-  flex: 2;
-  background: #7a4fd0;
+.gq-live,
+.gq-live canvas {
+  touch-action: none;
+}
+
+.gq-float {
+  position: absolute;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 2px solid rgba(255, 255, 255, 0.7);
+  border-radius: 50%;
+  background: rgba(25, 20, 35, 0.55);
+  color: #fff;
+  font-weight: 700;
+  line-height: 1;
+  touch-action: none;
+}
+
+.gq-float[hidden],
+.gq-stage:not(.gq-full) #gq-exit {
+  display: none;
+}
+
+#gq-exit {
+  top: 12%;
+  right: 0.75rem;
+}
+
+#gq-pause {
+  top: 12%;
+  right: 0.75rem;
+}
+
+.gq-full #gq-pause {
+  right: 4.25rem;
+}
+
+#gq-throw {
+  bottom: 20%;
+  left: 0.75rem;
+  width: 4.5rem;
+  height: 4.5rem;
+  background: rgba(192, 57, 43, 0.85);
+}
+
+.gq-lock,
+.gq-lock body {
+  overflow: hidden;
+  overscroll-behavior: none;
+  background: #14101c;
+}
+
+.gq-lock #quarto-header {
+  visibility: hidden;
+}
+
+.gq-stage.gq-full {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: #14101c;
+}
+
+.gq-full .gq-screen {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+
+.gq-full canvas {
+  width: min(100vw, 100vh * 768 / 416);
+  width: min(100vw, 100dvh * 768 / 416);
+  border-radius: 0;
+}
+
+/* A phone held upright: turn the picture, so that the game is always landscape */
+@media (orientation: portrait) and (pointer: coarse) {
+  .gq-full .gq-screen {
+    inset: auto;
+    top: 50%;
+    left: 50%;
+    width: 100vh;
+    width: 100dvh;
+    height: 100vw;
+    transform: translate(-50%, -50%) rotate(90deg);
+  }
+
+  .gq-full canvas {
+    width: min(100vh, 100vw * 768 / 416);
+    width: min(100dvh, 100vw * 768 / 416);
+  }
 }
 
 .gq-help {
@@ -121,18 +200,18 @@
   padding: 0.1rem 0.6rem;
 }
 
-@media (pointer: coarse) {
-  .gq-pad {
-    display: flex;
-  }
-
-  .gq-help span {
-    display: none;
-  }
+.gq-thumbs {
+  display: none;
 }
 
-.gq-pad button:disabled {
-  opacity: 0.35;
+@media (pointer: coarse) {
+  .gq-keys {
+    display: none;
+  }
+
+  .gq-thumbs {
+    display: inline;
+  }
 }
 
 .gq-panels {
