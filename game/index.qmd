@@ -1,0 +1,55 @@
+---
+title: "Grant Quest"
+description-meta: "Grant Quest is a small, silly browser game about a scientist who collects manuscripts, dodges bugs, failed experiments, and swinging exams, and chases a research grant."
+toc: false
+page-layout: full
+resources:
+  - game.js
+---
+
+```{=html}
+<div class="gq">
+  <canvas id="grant-quest" width="768" height="416" tabindex="0" role="img" aria-label="Grant Quest, a jump-and-run game. Press Enter to start, use the arrow keys to move, Space to jump, and F to throw food."></canvas>
+  <div class="gq-pad">
+    <button type="button" data-gq="l" aria-label="Move left">&#9664;</button>
+    <button type="button" data-gq="r" aria-label="Move right">&#9654;</button>
+    <button type="button" data-gq="f" aria-label="Throw free food" disabled>Throw</button>
+    <button type="button" data-gq="j" class="gq-jump" aria-label="Jump">Jump</button>
+  </div>
+  <p class="gq-help">
+    <span><kbd>&larr;</kbd> <kbd>&rarr;</kbd> move</span>
+    <span><kbd>Space</kbd> jump (hold to jump higher)</span>
+    <span><kbd>F</kbd> throw free food (if any)</span>
+    <span><kbd>P</kbd> pause</span>
+    <button type="button" id="gq-mute" aria-pressed="false">Sound: on</button>
+  </p>
+  <div class="gq-panels">
+    <section aria-labelledby="gq-avatar-title">
+      <h2 id="gq-avatar-title" class="no-anchor">Create your scientist</h2>
+      <div class="gq-avatar">
+        <div>
+          <canvas id="gq-preview" width="190" height="230" role="img" aria-label="Preview of your scientist"></canvas>
+          <button type="button" id="gq-random" class="btn btn-sm btn-outline-secondary">Randomize</button>
+        </div>
+        <div>
+          <div id="gq-editor"></div>
+        </div>
+      </div>
+    </section>
+    <section aria-labelledby="gq-board-title">
+      <h2 id="gq-board-title" class="no-anchor">Highscores</h2>
+      <table class="table table-sm">
+        <thead><tr><th scope="col">#</th><th scope="col">Scientist</th><th scope="col">Impact</th><th scope="col">Papers</th><th scope="col">Outcome</th></tr></thead>
+        <tbody id="gq-board"></tbody>
+      </table>
+      <p class="gq-note">Only you see this list. It is stored in your browser and never sent anywhere. <button type="button" id="gq-clear" class="btn btn-sm btn-link" hidden>Clear</button></p>
+    </section>
+  </div>
+  <p id="gq-status" class="visually-hidden" role="status"></p>
+</div>
+<script src="game.js"></script>
+```
+
+**Hints:** Tenure is reserved for highly productive scientists. Coffee restores motivation and makes you bigger and temporarily invincible, as in real life. Free food is rare. If you find some, throw it at your problems with <kbd>F</kbd>.
+
+*Any resemblance to actual reviewers, living or on sabbatical, is purely coincidental.*
