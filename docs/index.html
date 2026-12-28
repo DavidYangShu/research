@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="David Yang Shu is a postdoctoral associate at MIT working on carbon capture, life-cycle assessment, and the optimization of sustainable energy systems.">
 
 <title>David Yang Shu – David Yang Shu | Research</title>
 <style>
@@ -79,10 +80,10 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-image','listing-description','listing-categories','listing-author','listing-date',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-image','listing-title','listing-categories','listing-description','listing-author','listing-date','listing-credit',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       page: 18,
     pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
-      searchColumns: ["listing-title","listing-image","listing-description","listing-categories","listing-author","listing-date"],
+      searchColumns: ["listing-title","listing-image","listing-description","listing-categories","listing-author","listing-date","listing-credit","listing-image-alt"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -131,11 +132,13 @@ window.Quarto = {
 </script>
 
 <link rel="stylesheet" href="styles.css">
-<meta property="og:title" content="David Yang Shu – David Yang Shu | Research">
+<meta property="og:title" content="David Yang Shu">
 <meta property="og:image" content="https://davidyangshu.github.io/research/profile_pic.jpg">
 <meta property="og:site_name" content="David Yang Shu | Research">
-<meta name="twitter:title" content="David Yang Shu – David Yang Shu | Research">
+<meta property="og:image:alt" content="Portrait of David Yang Shu">
+<meta name="twitter:title" content="David Yang Shu">
 <meta name="twitter:image" content="https://davidyangshu.github.io/research/profile_pic.jpg">
+<meta name="twitter:image:alt" content="Portrait of David Yang Shu">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -187,7 +190,7 @@ window.Quarto = {
 
 
 <div class="quarto-about-jolla">
-  <img src="./profile_pic.jpg" class="about-image
+  <img src="./profile_pic.jpg" alt="Portrait of David Yang Shu" class="about-image
   round " style="height: 15em; width: 15em;">
  <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -196,56 +199,72 @@ window.Quarto = {
 <div class="quarto-title-meta">
   </div>
 </header><div id="hero-heading">
-<div style="text-align:center">
-<b><span>Postdoctoral Associate</span><br>
-</b></div><b>
-<div style="text-align:center; font-weight: normal">
-<p><a href="https://energy.mit.edu/">MIT Energy Initiative</a> &amp; <a href="https://shin.mit.edu/people/">Shin Group | ChemE | MIT </a><br></p>
+<div class="position">
+<p><strong>Postdoctoral Associate</strong><br>
+<a href="https://energy.mit.edu/">MIT Energy Initiative</a> &amp; <a href="https://shin.mit.edu/people/">Shin Group | ChemE | MIT</a></p>
 </div>
-<div style="text-align:center; font-weight: normal">
-<p><br> Hey there!<br>
-I am a postdoctoral associate at MIT working on the nonlinear optimal design of carbon capture units under uncertainty and reducing emissions from hard-to-abate industries. My research spans environmental life-cycle assessment, process optimization, and sustainable system design, with applications in carbon capture and storage technologies and the broader energy transition.<br>
-In my doctoral studies at ETH Zurich (Switzerland), I investigated the design and operation of net-zero energy systems employing multi-criterial optimization to evaluate trade-offs between economic and environmental objectives. I further applied bilevel optimization to model market interactions in the energy transition.<br>
-In my research, I have contributed to the Horizon 2020 project <a href="https://cordis.europa.eu/project/id/838031"> DMX™ Demonstration in Dunkirk (3D)</a> by performing life-cycle assessments for full-scale CCUS supply chains. I also evaluated the sustainability of carbon dioxide transport in the Swiss demonstration project <a href="https://www.demoupcarma.ethz.ch/en/home/"> DemoUpCARMA</a>, in which we captured and transported CO<sub>2</sub> all the way fom Switzerland to Iceland for geological storage in basaltic rock. Currently, I am working on the techno-economic and life-cycle assessment of carbon capture technologies and on their process-level design using GPU-accelerated optimization methods within projects funded by the Future Energy System Center and the U.S. Department of Energy.<br>
-Interested in my research? Let me know, I am happy chat!</p>
+<div class="bio">
+<p>Hey there!</p>
+<p>I am a postdoctoral associate at MIT working on the nonlinear optimal design of carbon capture units under uncertainty and reducing emissions from hard-to-abate industries. My research spans environmental life-cycle assessment, process optimization, and sustainable system design, with applications in carbon capture and storage technologies and the broader energy transition.</p>
+<p>Currently, I am working on the techno-economic and life-cycle assessment of carbon capture technologies and on their process-level design using GPU-accelerated optimization methods within projects funded by the Future Energy Systems Center and the U.S. Department of Energy.</p>
+<p>In my doctoral studies at ETH Zurich (Switzerland), I investigated the design and operation of net-zero energy systems employing multi-criteria optimization to evaluate trade-offs between economic and environmental objectives. I further applied bilevel optimization to model market interactions in the energy transition.</p>
+<p>I have contributed to the Horizon 2020 project <a href="https://cordis.europa.eu/project/id/838031">DMX™ Demonstration in Dunkirk (3D)</a> by performing life-cycle assessments for full-scale CCUS supply chains. I also evaluated the sustainability of carbon dioxide transport in the Swiss demonstration project <a href="https://www.demoupcarma.ethz.ch/en/home/">DemoUpCARMA</a>, in which we captured and transported CO<sub>2</sub> all the way from Switzerland to Iceland for geological storage in basaltic rock.</p>
+<p>Interested in my research? Let me know, I am happy to chat!</p>
 </div>
-<br>
-<div style="text-align:center;margin-bottom:10px">
-<a href="./publications/index.html" style="text-decoration:none; color:black; hover:blue; font-family: Helvetia, Arial, sans-serif;"> <b>Recent Publications &amp; News</b></a>
-</div>
-<!-- :::{#listing-placing} -->
-
-
-</b></div> 
+</div> 
   <hr class="about-sep">
    <div class="about-links">
   <a href="mailto:davidshu@mit.edu" class="about-link" rel="" target="">
     <i class="bi bi-envelope"></i>
-     <span class="about-link-text"></span>
+     <span class="about-link-text">Email</span>
   </a>
   <a href="https://www.linkedin.com/in/shudavid" class="about-link" rel="" target="">
     <i class="bi bi-linkedin"></i>
-     <span class="about-link-text"></span>
+     <span class="about-link-text">LinkedIn</span>
   </a>
   <a href="https://scholar.google.com/citations?user=tWMmxdUAAAAJ&amp;hl=en&amp;oi=ao" class="about-link" rel="" target="">
     <i class="bi bi-google"></i>
-     <span class="about-link-text"></span>
+     <span class="about-link-text">Google Scholar</span>
   </a>
   <a href="https://orcid.org/0000-0003-4096-3883" class="about-link" rel="" target="">
     <i class="bi bi-file-text"></i>
-     <span class="about-link-text"></span>
+     <span class="about-link-text">ORCID</span>
   </a>
 </div>
 </div>
-<b>
 
-</b><div class="quarto-listing quarto-listing-container-grid" id="listing-listing-placing">
+<section id="research" class="level2 recent-heading">
+<h2 class="recent-heading" data-anchor-id="research">Research</h2>
+<div class="grid research">
+<div class="g-col-12 g-col-md-4">
+<p><strong>Sustainable process design</strong></p>
+<p>I model and optimize processes such as carbon capture to reduce their cost and environmental impact.</p>
+<p><em>Selected work:</em> <a href="https://doi.org/10.1016/j.ijggc.2025.104396">carbon capture in steel production</a>, <a href="https://doi.org/10.1016/j.checir.2026.100041">direct air capture</a></p>
+</div>
+<div class="g-col-12 g-col-md-4">
+<p><strong>Energy system transitions</strong></p>
+<p>I optimize how sector-coupled energy systems can reach net-zero emissions, from industrial sites to Europe.</p>
+<p><em>Selected work:</em> <a href="https://doi.org/10.1016/j.rser.2023.113246">role of carbon capture and storage</a>, <a href="https://doi.org/10.1016/j.isci.2024.110168">market interactions</a></p>
+</div>
+<div class="g-col-12 g-col-md-4">
+<p><strong>Sustainability across scales</strong></p>
+<p>I develop open-source tools and data that connect optimization with life-cycle assessment and planetary boundaries.</p>
+<p><em>Selected work:</em> <a href="https://doi.org/10.3389/fenrg.2022.884525">SecMOD</a>, <a href="https://doi.org/10.1038/s41597-026-07797-w">planetary-boundary factors</a></p>
+</div>
+</div>
+<div class="bored">
+<p><a href="./game/index.html" title="Take a coffee break with Grant Quest"><i class="bi bi-cup-hot" aria-hidden="true"></i> Bored?</a></p>
+</div>
+</section>
+<section id="recent-publications-and-news" class="level2 recent-heading">
+<h2 class="recent-heading" data-anchor-id="recent-publications-and-news">Recent publications and news</h2>
+<div id="listing-listing-placing" class="quarto-listing quarto-listing-container-grid">
 <div class="list grid quarto-listing-cols-3">
 <div class="g-col-1" data-index="0" data-categories="TENBJTJDb3Blbi1zb3VyY2U=" data-listing-date-sort="1783137600000">
 <a href="https://doi.org/10.1038/s41597-026-07797-w" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41597-026-07797-w/MediaObjects/41597_2026_7797_Fig1_HTML.png" class="thumbnail-image card-img" style="height: 166px;">
+<img loading="lazy" src="./images/aesa-factors.jpg" class="thumbnail-image card-img" style="height: 166px;" alt="Histogram of the percentage deviations between characterization factors of this dataset and those of an earlier study">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -259,7 +278,7 @@ Allocation and characterisation factors for absolute environmental sustainabilit
 
 </div>
 <div class="card-text listing-description delink">
-<p>In this publications, we provide data and methods to implement planetary-boundaries-based absolute environmental sustainability assessments. In particular, we descibe how to come up with allocation factors for economic sectors within specified regions and how characterization factors can be…</p>
+<p>In this publication, we provide data and methods to implement planetary-boundaries-based absolute environmental sustainability assessments. In particular, we describe how to come up with allocation factors for economic sectors within specified regions and how characterization factors can be…</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -269,6 +288,18 @@ Jan Marcus Hartmann, <b>David Yang Shu</b>, André Bardow, Niklas von der Assen
 2026-07-04
 </div>
 </div>
+<table class="card-other-values">
+
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+CC BY 4.0, Hartmann et al.
+</td>
+</tr>
+
+</tbody></table>
 </div>
 </div></a>
 </div>
@@ -276,7 +307,7 @@ Jan Marcus Hartmann, <b>David Yang Shu</b>, André Bardow, Niklas von der Assen
 <a href="https://doi.org/10.1016/j.checir.2026.100041" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="https://ars.els-cdn.com/content/image/1-s2.0-S305129482600037X-gr1_lrg.jpg" class="thumbnail-image card-img" style="height: 166px;">
+<img loading="lazy" src="./images/calcium-looping-dac.jpg" class="thumbnail-image card-img" style="height: 166px;" alt="System boundaries of the calcium-looping direct air capture assessment, from feedstock and electricity to storage">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -302,14 +333,26 @@ Vittoria Bolongaro, <b>David Yang Shu</b>, Noah McQueen, André Bardow
 2026-06-04
 </div>
 </div>
+<table class="card-other-values">
+
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+CC BY 4.0, Bolongaro et al.
+</td>
+</tr>
+
+</tbody></table>
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="2" data-categories="Q0NTJTJDaW5kdXN0cnklMkNPcHRpbWl6YXRpb24=" data-listing-date-sort="1780459200000">
+<div class="g-col-1" data-index="2" data-categories="Q0NTJTJDaW5kdXN0cnklMkNvcHRpbWl6YXRpb24=" data-listing-date-sort="1780459200000">
 <a href="https://doi.org/10.1016/j.ijggc.2026.104698" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="https://ars.els-cdn.com/content/image/1-s2.0-S1750583626001301-ga1_lrg.jpg" class="thumbnail-image card-img" style="height: 166px;">
+<img loading="lazy" src="./images/multimodal-co2-transport.jpg" class="thumbnail-image card-img" style="height: 166px;" alt="Graphical abstract: multi-modal transport scales up carbon dioxide networks faster than pipelines alone">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -321,7 +364,7 @@ Beyond pipelines: Multi-modal CO₂ transport enables timely CO₂ capture, tran
 
 <div class="listing-category" onclick="window.quartoListingCategory('aW5kdXN0cnk='); return false;">industry</div>
 
-<div class="listing-category" onclick="window.quartoListingCategory('T3B0aW1pemF0aW9u'); return false;">Optimization</div>
+<div class="listing-category" onclick="window.quartoListingCategory('b3B0aW1pemF0aW9u'); return false;">optimization</div>
 
 </div>
 <div class="card-text listing-description delink">
@@ -335,12 +378,34 @@ Johannes Burger, <b>David Yang Shu</b>, André Bardow, Giovanni Sansavini
 2026-06-03
 </div>
 </div>
+<table class="card-other-values">
+
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+CC BY 4.0, Burger et al.
+</td>
+</tr>
+
+</tbody></table>
 </div>
 </div></a>
 </div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
-</div></main><b> <!-- /main -->
+</div>
+<div class="recent-links">
+<p><a href="./publications/index.html">All publications and news</a></p>
+</div>
+
+
+
+
+</section>
+
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const isCodeAnnotation = (el) => {
@@ -733,10 +798,10 @@ Johannes Burger, <b>David Yang Shu</b>, André Bardow, Giovanni Sansavini
     }
   });
   </script>
-</b></div><b> <!-- /content -->
+</div> <!-- /content -->
 <script data-goatcounter="https://0112358.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
 
 
 
 
-</b></body></html>
+</body></html>

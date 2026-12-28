@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Publications, talks, and news by David Yang Shu on carbon capture and storage, life-cycle assessment, and energy systems optimization.">
 
 <title>Publications and News – David Yang Shu | Research</title>
 <style>
@@ -72,21 +73,20 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    const listingTargetEl = window.document.querySelector('#listing-publications .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-title','listing-image','listing-description','listing-categories','listing-author','listing-date',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
-      page: 18,
-    pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
-      searchColumns: ["listing-title","listing-image","listing-description","listing-categories","listing-author","listing-date"],
+      valueNames: ['listing-image','listing-title','listing-categories','listing-description','listing-author','listing-date','listing-credit',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
+      
+      searchColumns: ["listing-title","listing-image","listing-description","listing-categories","listing-author","listing-date","listing-credit","listing-image-alt"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+    window['quarto-listings']['listing-publications'] = new List('listing-publications', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -134,16 +134,18 @@ window.Quarto = {
 <meta property="og:title" content="Publications and News – David Yang Shu | Research">
 <meta property="og:image" content="https://davidyangshu.github.io/research/preview.png">
 <meta property="og:site_name" content="David Yang Shu | Research">
+<meta property="og:image:alt" content="Illustration for the doctoral thesis showing industry, energy systems, and the environment on a stylized tree">
 <meta property="og:image:height" content="707">
 <meta property="og:image:width" content="691">
 <meta name="twitter:title" content="Publications and News – David Yang Shu | Research">
 <meta name="twitter:image" content="https://davidyangshu.github.io/research/preview.png">
+<meta name="twitter:image:alt" content="Illustration for the doctoral thesis showing industry, energy systems, and the environment on a stylized tree">
 <meta name="twitter:image-height" content="707">
 <meta name="twitter:image-width" content="691">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light">
+<body class="nav-fixed quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -183,7 +185,9 @@ window.Quarto = {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(26)</span></div><div class="category" data-category="Q0NT">CCS <span class="quarto-category-count">(11)</span></div><div class="category" data-category="ZGVtb25zdHJhdGlvbg==">demonstration <span class="quarto-category-count">(1)</span></div><div class="category" data-category="ZGVzaWdu">design <span class="quarto-category-count">(4)</span></div><div class="category" data-category="ZW5lcmd5JTIwc3lzdGVtcw==">energy systems <span class="quarto-category-count">(14)</span></div><div class="category" data-category="aW5kdXN0cnk=">industry <span class="quarto-category-count">(16)</span></div><div class="category" data-category="TENB">LCA <span class="quarto-category-count">(14)</span></div><div class="category" data-category="bmV3cw==">news <span class="quarto-category-count">(4)</span></div><div class="category" data-category="b3Blbi1zb3VyY2U=">open-source <span class="quarto-category-count">(4)</span></div><div class="category" data-category="b3BlcmF0aW9u">operation <span class="quarto-category-count">(6)</span></div><div class="category" data-category="b3B0aW1pemF0aW9u">optimization <span class="quarto-category-count">(15)</span></div></div></div>
 <!-- main -->
 <div class="quarto-about-solana column-body">
   <div class="about-entity">
@@ -197,29 +201,27 @@ window.Quarto = {
 </header> <div class="about-links">
   <a href="mailto:davidshu@mit.edu" class="about-link" rel="" target="">
     <i class="bi bi-envelope"></i>
-     <span class="about-link-text"></span>
+     <span class="about-link-text">Email</span>
   </a>
   <a href="https://www.linkedin.com/in/shudavid" class="about-link" rel="" target="">
     <i class="bi bi-linkedin"></i>
-     <span class="about-link-text"></span>
+     <span class="about-link-text">LinkedIn</span>
   </a>
   <a href="https://scholar.google.com/citations?user=tWMmxdUAAAAJ&amp;hl=en&amp;oi=ao" class="about-link" rel="" target="">
     <i class="bi bi-google"></i>
-     <span class="about-link-text"></span>
+     <span class="about-link-text">Google Scholar</span>
   </a>
   <a href="https://orcid.org/0000-0003-4096-3883" class="about-link" rel="" target="">
     <i class="bi bi-file-text"></i>
-     <span class="about-link-text"></span>
+     <span class="about-link-text">ORCID</span>
   </a>
 </div>
       <div class="about-contents"><main class="content" id="quarto-document-content">
-
-
-<div class="quarto-listing quarto-listing-container-grid" id="listing-listing">
+<div id="listing-publications" class="quarto-listing quarto-listing-container-grid">
 <div class="listing-actions-group">
    <div class="input-group input-group-sm quarto-listing-sort">
     <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
-    <select id="listing-listing-sort" class="form-select" aria-label="Order By" onchange="window['quarto-listings']['listing-listing'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
+    <select id="listing-publications-sort" class="form-select" aria-label="Order By" onchange="window['quarto-listings']['listing-publications'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
       <option value="" disabled="" selected="" hidden="">Order By</option>
       <option value="index" data-direction="asc">Default</option>
       <option value="listing-title" data-direction="asc">
@@ -243,7 +245,7 @@ window.Quarto = {
 <a href="https://doi.org/10.1038/s41597-026-07797-w" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41597-026-07797-w/MediaObjects/41597_2026_7797_Fig1_HTML.png" class="thumbnail-image card-img" style="height: 250px;">
+<img loading="lazy" src="../images/aesa-factors.jpg" class="thumbnail-image card-img" style="height: 250px;" alt="Histogram of the percentage deviations between characterization factors of this dataset and those of an earlier study">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -254,7 +256,7 @@ Allocation and characterisation factors for absolute environmental sustainabilit
 <div class="listing-category" onclick="window.quartoListingCategory('b3Blbi1zb3VyY2U='); return false;">open-source</div>
 </div>
 <div class="card-text listing-description delink">
-<p>In this publications, we provide data and methods to implement planetary-boundaries-based absolute environmental sustainability assessments. In particular, we descibe how to come up with allocation factors for economic sectors within specified regions and how characterization factors can be implemented with ecoinvent within the Brightway2 environment. We hope that this publication will support the community in sustainability research.</p>
+<p>In this publication, we provide data and methods to implement planetary-boundaries-based absolute environmental sustainability assessments. In particular, we describe how to come up with allocation factors for economic sectors within specified regions and how characterization factors can be implemented with ecoinvent within the Brightway2 environment. We hope that this publication will support the LCA community in performing absolute sustainability assessments.</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -264,6 +266,16 @@ Jan Marcus Hartmann, <b>David Yang Shu</b>, André Bardow, Niklas von der Assen
 2026-07-04
 </div>
 </div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+CC BY 4.0, Hartmann et al.
+</td>
+</tr>
+</tbody></table>
 </div>
 </div></a>
 </div>
@@ -271,7 +283,7 @@ Jan Marcus Hartmann, <b>David Yang Shu</b>, André Bardow, Niklas von der Assen
 <a href="https://doi.org/10.1016/j.checir.2026.100041" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="https://ars.els-cdn.com/content/image/1-s2.0-S305129482600037X-gr1_lrg.jpg" class="thumbnail-image card-img" style="height: 250px;">
+<img loading="lazy" src="../images/calcium-looping-dac.jpg" class="thumbnail-image card-img" style="height: 250px;" alt="System boundaries of the calcium-looping direct air capture assessment, from feedstock and electricity to storage">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -293,14 +305,24 @@ Vittoria Bolongaro, <b>David Yang Shu</b>, Noah McQueen, André Bardow
 2026-06-04
 </div>
 </div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+CC BY 4.0, Bolongaro et al.
+</td>
+</tr>
+</tbody></table>
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="2" data-categories="Q0NTJTJDaW5kdXN0cnklMkNPcHRpbWl6YXRpb24=" data-listing-date-sort="1780459200000">
+<div class="g-col-1" data-index="2" data-categories="Q0NTJTJDaW5kdXN0cnklMkNvcHRpbWl6YXRpb24=" data-listing-date-sort="1780459200000">
 <a href="https://doi.org/10.1016/j.ijggc.2026.104698" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="https://ars.els-cdn.com/content/image/1-s2.0-S1750583626001301-ga1_lrg.jpg" class="thumbnail-image card-img" style="height: 250px;">
+<img loading="lazy" src="../images/multimodal-co2-transport.jpg" class="thumbnail-image card-img" style="height: 250px;" alt="Graphical abstract: multi-modal transport scales up carbon dioxide networks faster than pipelines alone">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -309,7 +331,7 @@ Beyond pipelines: Multi-modal CO₂ transport enables timely CO₂ capture, tran
 <div class="listing-categories">
 <div class="listing-category" onclick="window.quartoListingCategory('Q0NT'); return false;">CCS</div>
 <div class="listing-category" onclick="window.quartoListingCategory('aW5kdXN0cnk='); return false;">industry</div>
-<div class="listing-category" onclick="window.quartoListingCategory('T3B0aW1pemF0aW9u'); return false;">Optimization</div>
+<div class="listing-category" onclick="window.quartoListingCategory('b3B0aW1pemF0aW9u'); return false;">optimization</div>
 </div>
 <div class="card-text listing-description delink">
 <p>In this publication, we investigate how slow CO₂ pipeline deployment could affect capture, transport, and storage value chains. Using a CO₂ transport network optimization model, we introduce pipeline diffusion limits and apply them to our case study of Switzerland. Our results show that limited expansion rates could cause a 9% CO₂ sequestration deficit. We further demonstrate that non-pipeline transport can overcome these limits to meet policy goals with limited cost increases, making multi-modal transport a robust alternative to relying solely on pipelines.</p>
@@ -322,14 +344,61 @@ Johannes Burger, <b>David Yang Shu</b>, André Bardow, Giovanni Sansavini
 2026-06-03
 </div>
 </div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+CC BY 4.0, Burger et al.
+</td>
+</tr>
+</tbody></table>
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="3" data-categories="bmV3cw==" data-listing-date-sort="1759982400000">
+<div class="g-col-1" data-index="3" data-categories="bmV3cw==" data-listing-date-sort="1769144400000">
+<a href="https://doi.org/10.3929/ethz-b-000692837" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="../preview.png" class="thumbnail-image card-img" style="height: 250px;" alt="Illustration for the doctoral thesis showing industry, energy systems, and the environment on a stylized tree">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+ETH Medal for my doctoral thesis
+</h5>
+<div class="listing-categories">
+<div class="listing-category" onclick="window.quartoListingCategory('bmV3cw=='); return false;">news</div>
+</div>
+<div class="card-text listing-description delink">
+<p>My doctoral thesis <i>Design and Operation of Sustainable Net-Zero Energy Systems</i> was awarded the ETH Medal, with which ETH Zurich recognizes outstanding doctoral theses. The thesis investigates the role of carbon capture, removal, and storage in the transition to net-zero.</p>
+</div>
+<div class="card-attribution card-text-small justify">
+<div class="listing-author">
+<b>David Yang Shu</b>
+</div>
+<div class="listing-date">
+2026-01-23
+</div>
+</div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+&nbsp;
+</td>
+</tr>
+</tbody></table>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="4" data-categories="bmV3cw==" data-listing-date-sort="1759982400000">
 <a href="https://pse-seminar.mit.edu/seminars/shu/" class="quarto-grid-link">
 </a><div class="quarto-grid-item card h-100 card-left"><a href="https://pse-seminar.mit.edu/seminars/shu/" class="quarto-grid-link">
 <p class="card-img-top">
-<img loading="lazy" src="../pse-seminar.jpg" class="thumbnail-image card-img" style="height: 250px;">
+<img loading="lazy" src="../images/pse-seminar.jpg" class="thumbnail-image card-img" style="height: 250px;" alt="Title slide of the MIT PSE seminar talk on environmental life-cycle assessment for sustainable energy systems">
 </p>
 </a><div class="card-body post-contents"><a href="https://pse-seminar.mit.edu/seminars/shu/" class="quarto-grid-link">
 <h5 class="no-anchor card-title listing-title">
@@ -339,7 +408,7 @@ MIT PSE Seminar: Environmental life-cycle assessment for sustainable energy syst
 <div class="listing-category" onclick="window.quartoListingCategory('bmV3cw=='); return false;">news</div>
 </div>
 </a><div class="card-text listing-description delink"><a href="https://pse-seminar.mit.edu/seminars/shu/" class="quarto-grid-link">
-</a><p><a href="https://pse-seminar.mit.edu/seminars/shu/" class="quarto-grid-link">Join my talk on life-cycle assessment for sustainable energy systems at the MIT PSE seminar on October 9, 2025. In this talk, I will share insights from two demonstrator projects that explore the environmental impacts of carbon capture and storage supply chains. We further discuss how integrating process-level environmental assessments into broader system-level analyses can reveal system-wide knock-on effects. Checkout the other talks we have organized for you in the </a><a href="https://pse-seminar.mit.edu/">MIT PSE seminar series</a>.</p>
+</a><p><a href="https://pse-seminar.mit.edu/seminars/shu/" class="quarto-grid-link">Join my talk on life-cycle assessment for sustainable energy systems at the MIT PSE seminar on October 9, 2025. In this talk, I will share insights from two demonstrator projects that explore the environmental impacts of carbon capture and storage supply chains. We further discuss how integrating process-level environmental assessments into broader system-level analyses can reveal system-wide knock-on effects. Check out the other talks we have organized for you in the </a><a href="https://pse-seminar.mit.edu/">MIT PSE seminar series</a>.</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -349,14 +418,24 @@ MIT PSE Seminar: Environmental life-cycle assessment for sustainable energy syst
 2025-10-09
 </div>
 </div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+&nbsp;
+</td>
+</tr>
+</tbody></table>
 </div>
 </div>
 </div>
-<div class="g-col-1" data-index="4" data-categories="Q0NTJTJDaW5kdXN0cnklMkNMQ0E=" data-listing-date-sort="1759291200000">
+<div class="g-col-1" data-index="5" data-categories="Q0NTJTJDaW5kdXN0cnklMkNMQ0E=" data-listing-date-sort="1759291200000">
 <a href="https://doi.org/10.1039/D5EE01732G" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="../DAC.jpg" class="thumbnail-image card-img" style="height: 250px;">
+<img loading="lazy" src="../images/dac-review.jpg" class="thumbnail-image card-img" style="height: 250px;" alt="Line chart of the climate change impact of direct air capture and storage against the greenhouse gas intensity of electricity">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -378,14 +457,24 @@ Mijndert Van der Spek, André Bardow, Chad M. Baum, Vittoria Bolongaro, Vincent 
 2025-10-01
 </div>
 </div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+CC BY 3.0, Van der Spek et al.
+</td>
+</tr>
+</tbody></table>
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="5" data-categories="ZW5lcmd5JTIwc3lzdGVtcyUyQ2luZHVzdHJ5JTJDb3B0aW1pemF0aW9u" data-listing-date-sort="1751515200000">
+<div class="g-col-1" data-index="6" data-categories="ZW5lcmd5JTIwc3lzdGVtcyUyQ2luZHVzdHJ5JTJDb3B0aW1pemF0aW9u" data-listing-date-sort="1751515200000">
 <a href="https://doi.org/10.1039/D5EE01118C" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="https://rscj.silverchair-cdn.com/rscj/content_public/journal/ee/18/16/10.1039_d5ee01118c/1/d5ee01118c-ga.png?Expires=1786477189&amp;Signature=gPTbK8CukNklY1NEBvFeCYSYodWTOrjAYEAI-LfHZ3mitIhdYhSUK~k3E-KJUI~7ciKOXL7j7GwzNOgU2DoCxdsCZ6arQ2vIogKnkc8lYsdUbjvsz3mkjXVplZPKC0SLyLf3jbyWhgTezXR90mq7LKw0GpkLe63VleRJR9MVpbnT6M2nVe18yvvhTZv8dqAo5rpWXz0lcbr0P0y4psb7mjlIAE-n6bzlw~ZBpbDTeZwVbBp9F0adAL04ItKJCQKrK9UA7A-mC0ozUEqOFjYr4PRIvLGvPY7-rTa1M6SjTl762qY8U8YZCklj2~k527VCPfHJ7l0TkPKqjP9FW0YNPg__&amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" class="thumbnail-image card-img" style="height: 250px;">
+<img loading="lazy" src="../images/chemical-transition.jpg" class="thumbnail-image card-img" style="height: 250px;" alt="Schematic of the processes in the chemical industry model, from feedstocks to base and high-value chemicals">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -407,14 +496,24 @@ Patricia Mayer, Florian Joseph Baader, <b>David Yang Shu</b>, Ludger Leenders, C
 2025-07-03
 </div>
 </div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+CC BY 3.0, Mayer et al.
+</td>
+</tr>
+</tbody></table>
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="6" data-categories="Q0NTJTJDTENBJTJDaW5kdXN0cnk=" data-listing-date-sort="1749700800000">
+<div class="g-col-1" data-index="7" data-categories="Q0NTJTJDTENBJTJDaW5kdXN0cnk=" data-listing-date-sort="1749700800000">
 <a href="https://doi.org/10.1016/j.ijggc.2025.104396" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="https://ars.els-cdn.com/content/image/1-s2.0-S1750583625000945-gr1_lrg.jpg" class="thumbnail-image card-img" style="height: 250px;">
+<img loading="lazy" src="../images/dmx-steel-lca.jpg" class="thumbnail-image card-img" style="height: 250px;" alt="Process diagram of the DMX carbon capture process with absorber, decanter, and stripper">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -436,14 +535,24 @@ Demonstration of the DMX™ technology for carbon capture and storage in steel p
 2025-06-12
 </div>
 </div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+CC BY 4.0, Shu et al.
+</td>
+</tr>
+</tbody></table>
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="7" data-categories="Q0NTJTJDTENB" data-listing-date-sort="1746331200000">
+<div class="g-col-1" data-index="8" data-categories="Q0NTJTJDTENB" data-listing-date-sort="1746331200000">
 <a href="https://doi.org/10.1016/j.jclepro.2025.145659" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="https://ars.els-cdn.com/content/image/1-s2.0-S0959652625010091-ga1_lrg.jpg" class="thumbnail-image card-img" style="height: 250px;">
+<img loading="lazy" src="../images/co2-transport-lca.jpg" class="thumbnail-image card-img" style="height: 250px;" alt="Graphical abstract: inventory data and future scenarios lead to a ranking of transport modes, with pipelines having the lowest impact">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -464,14 +573,60 @@ Julian Nöhl, Johannes Burger, Pauline Oeuvray, Viola Becattini, Jan Seiler, <b>
 2025-05-04
 </div>
 </div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+CC BY 4.0, Nöhl et al.
+</td>
+</tr>
+</tbody></table>
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="8" data-categories="ZW5lcmd5JTIwc3lzdGVtcyUyQ2luZHVzdHJ5JTJDQ0NTJTJDTENBJTJDb3B0aW1pemF0aW9u" data-listing-date-sort="1724472000000">
+<div class="g-col-1" data-index="9" data-categories="Q0NTJTJDTENBJTJDaW5kdXN0cnk=" data-listing-date-sort="1743480000000">
+<a href="https://doi.org/10.31030/3600842" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+DIN SPEC 91508: Requirements for the Life Cycle Assessment of CCU- and CCS-Technologies
+</h5>
+<div class="listing-categories">
+<div class="listing-category" onclick="window.quartoListingCategory('Q0NT'); return false;">CCS</div>
+<div class="listing-category" onclick="window.quartoListingCategory('TENB'); return false;">LCA</div>
+<div class="listing-category" onclick="window.quartoListingCategory('aW5kdXN0cnk='); return false;">industry</div>
+</div>
+<div class="card-text listing-description delink">
+<p>I had the opportunity to contribute to this DIN SPEC, which defines requirements for the life-cycle assessment of carbon capture and utilization (CCU) and carbon capture and storage (CCS) technologies. The document complements the ISO 14000 series and is available in German and English.</p>
+</div>
+<div class="card-attribution card-text-small justify">
+<div class="listing-author">
+Volker Sick, Tim Langhorst, André Bardow, Jan Seiler, <b>David Yang Shu</b>, Matthias Stratmann
+</div>
+<div class="listing-date">
+2025-04-01
+</div>
+</div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+&nbsp;
+</td>
+</tr>
+</tbody></table>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="10" data-categories="ZW5lcmd5JTIwc3lzdGVtcyUyQ2luZHVzdHJ5JTJDQ0NTJTJDTENBJTJDb3B0aW1pemF0aW9u" data-listing-date-sort="1724472000000">
 <a href="https://doi.org/10.3929/ethz-b-000692837" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="../preview.png" class="thumbnail-image card-img" style="height: 250px;">
+<img loading="lazy" src="../preview.png" class="thumbnail-image card-img" style="height: 250px;" alt="Illustration for the doctoral thesis showing industry, energy systems, and the environment on a stylized tree">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -485,7 +640,7 @@ Design and Operation of Sustainable Net-Zero Energy Systems
 <div class="listing-category" onclick="window.quartoListingCategory('b3B0aW1pemF0aW9u'); return false;">optimization</div>
 </div>
 <div class="card-text listing-description delink">
-<p>In my doctoral thesis, I investigate the role of carbon capture, removal, and storage technologies in contribute to the transition to net-zero. We consider industry with hard-to-abate emissions, the operation and the design of energy systems, and the environmental impacts of the transition.</p>
+<p>In my doctoral thesis, I investigate the role of carbon capture, removal, and storage technologies in the transition to net-zero. We consider industry with hard-to-abate emissions, the operation and the design of energy systems, and the environmental impacts of the transition.</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -495,14 +650,24 @@ David Yang Shu
 2024-08-24
 </div>
 </div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+&nbsp;
+</td>
+</tr>
+</tbody></table>
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="9" data-categories="bmV3cw==" data-listing-date-sort="1724472000000">
+<div class="g-col-1" data-index="11" data-categories="bmV3cw==" data-listing-date-sort="1724472000000">
 <a href="https://www.linkedin.com/feed/update/urn:li:activity:7237479078264504320/" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="../defense.jpg" class="thumbnail-image card-img" style="height: 250px;">
+<img loading="lazy" src="../images/defense.jpg" class="thumbnail-image card-img" style="height: 250px;" alt="David Yang Shu holding a handmade doctoral hat after the defense">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -522,14 +687,24 @@ David Yang Shu
 2024-08-24
 </div>
 </div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+&nbsp;
+</td>
+</tr>
+</tbody></table>
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="10" data-categories="ZW5lcmd5JTIwc3lzdGVtcyUyQ0NDUyUyQ0xDQSUyQ29wdGltaXphdGlvbg==" data-listing-date-sort="1723780800000">
+<div class="g-col-1" data-index="12" data-categories="ZW5lcmd5JTIwc3lzdGVtcyUyQ0NDUyUyQ0xDQSUyQ29wdGltaXphdGlvbg==" data-listing-date-sort="1723780800000">
 <a href="https://doi.org/10.69997/sct.126329" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="../PB.jpg" class="thumbnail-image card-img" style="height: 250px;">
+<img loading="lazy" src="../images/planetary-boundaries.jpg" class="thumbnail-image card-img" style="height: 250px;" alt="Bar chart of the share of each planetary boundary occupied in 2045 for three energy system designs, compared with 2016">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -552,14 +727,24 @@ Towards Designing Sector-Coupled Energy Systems Within Planetary Boundaries
 2024-08-16
 </div>
 </div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+CC BY-SA 4.0, Shu et al.
+</td>
+</tr>
+</tbody></table>
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="11" data-categories="ZW5lcmd5JTIwc3lzdGVtcyUyQ2luZHVzdHJ5JTJDb3B0aW1pemF0aW9u" data-listing-date-sort="1721275200000">
+<div class="g-col-1" data-index="13" data-categories="ZW5lcmd5JTIwc3lzdGVtcyUyQ2luZHVzdHJ5JTJDb3B0aW1pemF0aW9u" data-listing-date-sort="1721275200000">
 <a href="https://doi.org/10.3389/fenrg.2024.1443506" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="https://www.frontiersin.org/files/Articles/1443506/fenrg-12-1443506-HTML/image_m/fenrg-12-1443506-g001.jpg" class="thumbnail-image card-img" style="height: 250px;">
+<img loading="lazy" src="../images/demand-side-management.jpg" class="thumbnail-image card-img" style="height: 250px;" alt="Schematic of the Swiss energy system from imports and resources through conversion and storage to demands">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -581,14 +766,24 @@ Patricia Mayer, Mario Heer, <b>David Yang Shu</b>, Nik Zielonka, Ludger Leenders
 2024-07-18
 </div>
 </div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+CC BY 4.0, Mayer et al.
+</td>
+</tr>
+</tbody></table>
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="12" data-categories="ZW5lcmd5JTIwc3lzdGVtcyUyQ0xDQSUyQ29wdGltaXphdGlvbg==" data-listing-date-sort="1717041600000">
-<a href="https://doi.org/10.3929/ethz-b-000692837" class="quarto-grid-link">
+<div class="g-col-1" data-index="14" data-categories="ZW5lcmd5JTIwc3lzdGVtcyUyQ0xDQSUyQ29wdGltaXphdGlvbg==" data-listing-date-sort="1717041600000">
+<a href="https://doi.org/10.1016/j.isci.2024.110168" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="https://www.cell.com/cms/10.1016/j.isci.2024.110168/asset/f69ae5f3-a38c-49de-b790-6ebc65859f7b/main.assets/gr1_lrg.jpg" class="thumbnail-image card-img" style="height: 250px;">
+<img loading="lazy" src="../images/bilevel-transition.jpg" class="thumbnail-image card-img" style="height: 250px;" alt="Map of Europe showing installed power generation capacities by technology and the connecting power lines">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -610,14 +805,24 @@ Overcoming the central planner approach – Bilevel optimization of the European
 2024-05-30
 </div>
 </div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+CC BY 4.0, Shu et al.
+</td>
+</tr>
+</tbody></table>
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="13" data-categories="bmV3cw==" data-listing-date-sort="1685505600000">
+<div class="g-col-1" data-index="15" data-categories="bmV3cw==" data-listing-date-sort="1685505600000">
 <a href="https://www.research-collection.ethz.ch/handle/20.500.11850/616446" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="../GRC.jpg" class="thumbnail-image card-img" style="height: 250px;">
+<img loading="lazy" src="../images/grc-conference.jpg" class="thumbnail-image card-img" style="height: 250px;" alt="Group photo of conference participants around a cow statue with the letters GRC in Les Diablerets">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -627,7 +832,7 @@ Gordon Research Conference on CCUS in Les Diablerets
 <div class="listing-category" onclick="window.quartoListingCategory('bmV3cw=='); return false;">news</div>
 </div>
 <div class="card-text listing-description delink">
-<p>We had fun and great speakers at the GRC conference on CCUS that our group from ETH organized in Les Diablerets. On top of that our work on <i>The role of carbon capture &amp; storage to achieve net-zero energy systems</i> was elected for the best poster award by the conference participants.</p>
+<p>We had fun and great speakers at the GRC conference on CCUS that our group from ETH organized in Les Diablerets. On top of that our work on <i>The role of carbon capture &amp; storage to achieve net-zero energy systems</i> was selected for the best poster award by the conference participants.</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
@@ -637,14 +842,24 @@ Gordon Research Conference on CCUS in Les Diablerets
 2023-05-31
 </div>
 </div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+&nbsp;
+</td>
+</tr>
+</tbody></table>
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="14" data-categories="aW5kdXN0cnklMkNlbmVyZ3klMjBzeXN0ZW1zJTJDQ0NTJTJDTENBJTJDb3B0aW1pemF0aW9u" data-listing-date-sort="1679284800000">
+<div class="g-col-1" data-index="16" data-categories="aW5kdXN0cnklMkNlbmVyZ3klMjBzeXN0ZW1zJTJDQ0NTJTJDTENBJTJDb3B0aW1pemF0aW9u" data-listing-date-sort="1679284800000">
 <a href="https://doi.org/10.1016/j.rser.2023.113246" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="https://ars.els-cdn.com/content/image/1-s2.0-S1364032123001028-gr3.jpg" class="thumbnail-image card-img" style="height: 250px;">
+<img loading="lazy" src="../images/ccs-net-zero.jpg" class="thumbnail-image card-img" style="height: 250px;" alt="Greenhouse gas emissions and captured carbon dioxide from 2016 to 2045 for a cost-minimizing and a storage-minimizing scenario">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -668,14 +883,24 @@ The role of carbon capture and storage to achieve net-zero energy systems: Trade
 2023-03-20
 </div>
 </div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+CC BY 4.0, Shu et al.
+</td>
+</tr>
+</tbody></table>
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="15" data-categories="aW5kdXN0cnklMkNlbmVyZ3klMjBzeXN0ZW1zJTJDQ0NTJTJDTENBJTJDb3B0aW1pemF0aW9u" data-listing-date-sort="1678766400000">
+<div class="g-col-1" data-index="17" data-categories="aW5kdXN0cnklMkNlbmVyZ3klMjBzeXN0ZW1zJTJDQ0NTJTJDTENBJTJDb3B0aW1pemF0aW9u" data-listing-date-sort="1678766400000">
 <a href="https://www.youtube.com/watch?v=2bZgOsL-7vQ" class="quarto-grid-link">
 </a><div class="quarto-grid-item card h-100 card-left"><a href="https://www.youtube.com/watch?v=2bZgOsL-7vQ" class="quarto-grid-link">
 <p class="card-img-top">
-<img loading="lazy" src="../3D.jpg" class="thumbnail-image card-img" style="height: 250px;">
+<img loading="lazy" src="../images/3d-project.jpg" class="thumbnail-image card-img" style="height: 250px;" alt="Title slide of the DMX Demonstration in Dunkirk (3D) project presentation with a photo of the pilot plant">
 </p>
 </a><div class="card-body post-contents"><a href="https://www.youtube.com/watch?v=2bZgOsL-7vQ" class="quarto-grid-link">
 <h5 class="no-anchor card-title listing-title">
@@ -699,10 +924,20 @@ Vania Santos-Moreau, <b>David Yang Shu</b>
 2023-03-14
 </div>
 </div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+&nbsp;
+</td>
+</tr>
+</tbody></table>
 </div>
 </div>
 </div>
-<div class="g-col-1" data-index="16" data-categories="Q0NTJTJDTENBJTJDaW5kdXN0cnklMkNkZW1vbnN0cmF0aW9u" data-listing-date-sort="1668574800000">
+<div class="g-col-1" data-index="18" data-categories="Q0NTJTJDTENBJTJDaW5kdXN0cnklMkNkZW1vbnN0cmF0aW9u" data-listing-date-sort="1668574800000">
 <a href="https://dx.doi.org/10.2139/ssrn.4278568" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="card-body post-contents">
@@ -726,75 +961,24 @@ Insights from Life-Cycle Assessment of the Carbon Capture and Storage Supply Cha
 2022-11-16
 </div>
 </div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+&nbsp;
+</td>
+</tr>
+</tbody></table>
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="17" data-categories="TENBJTJDZW5lcmd5JTIwc3lzdGVtcyUyQ29waW1pemF0aW9u" data-listing-date-sort="1632456000000">
-<a href="https://www.youtube.com/watch?v=wXFocTL95hs" class="quarto-grid-link">
-</a><div class="quarto-grid-item card h-100 card-left"><a href="https://www.youtube.com/watch?v=wXFocTL95hs" class="quarto-grid-link">
-<p class="card-img-top">
-<img loading="lazy" src="../SecMOD.jpg" class="thumbnail-image card-img" style="height: 250px;">
-</p>
-</a><div class="card-body post-contents"><a href="https://www.youtube.com/watch?v=wXFocTL95hs" class="quarto-grid-link">
-<h5 class="no-anchor card-title listing-title">
-PATHFNDR Lunch Talk: What is “SecMOD”?
-</h5>
-<div class="listing-categories">
-<div class="listing-category" onclick="window.quartoListingCategory('TENB'); return false;">LCA</div>
-<div class="listing-category" onclick="window.quartoListingCategory('ZW5lcmd5JTIwc3lzdGVtcw=='); return false;">energy systems</div>
-<div class="listing-category" onclick="window.quartoListingCategory('b3BpbWl6YXRpb24='); return false;">opimization</div>
-</div>
-</a><div class="card-text listing-description delink"><a href="https://www.youtube.com/watch?v=wXFocTL95hs" class="quarto-grid-link">
-</a><p><a href="https://www.youtube.com/watch?v=wXFocTL95hs" class="quarto-grid-link">Christiane Reinert and I gave a </a><a href="https://www.youtube.com/watch?v=wXFocTL95hs"> short introduction</a> to our open-source energy system modeling, optimization, and life-cycle assessment framework <a href="https://doi.org/10.3389/fenrg.2022.884525"> “SecMOD”</a>. The seminar was hosted by the <a href="https://sweet-pathfndr.ch/"> SWEET PATHFNDR</a> project sponsored by the Swiss Federal Office of Energy, which among others aims to provide feasible transition pathways for Switzerland, developing tools as well as pilot and demonstration projects.</p>
-</div>
-<div class="card-attribution card-text-small justify">
-<div class="listing-author">
-Christiane Reinert, <b>David Yang Shu</b>
-</div>
-<div class="listing-date">
-2021-09-24
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="g-col-1" data-index="18" data-categories="aW5kdXN0cnklMkNlbmVyZ3klMjBzeXN0ZW1zJTJDZGVzaWduJTJDb3BlcmF0aW9uJTJDb3B0aW1pemF0aW9uJTJDb3Blbi1zb3VyY2U=" data-listing-date-sort="1620964800000">
-<a href="https://doi.org/10.1016/j.compchemeng.2021.107366" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" data-src="https://ars.els-cdn.com/content/image/1-s2.0-S0098135421001447-fx1_lrg.jpg" class="thumbnail-image card-img" style="height: 250px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-COMANDO: A Next-Generation Open-Source Framework for Energy Systems Optimization
-</h5>
-<div class="listing-categories">
-<div class="listing-category" onclick="window.quartoListingCategory('aW5kdXN0cnk='); return false;">industry</div>
-<div class="listing-category" onclick="window.quartoListingCategory('ZW5lcmd5JTIwc3lzdGVtcw=='); return false;">energy systems</div>
-<div class="listing-category" onclick="window.quartoListingCategory('ZGVzaWdu'); return false;">design</div>
-<div class="listing-category" onclick="window.quartoListingCategory('b3BlcmF0aW9u'); return false;">operation</div>
-<div class="listing-category" onclick="window.quartoListingCategory('b3B0aW1pemF0aW9u'); return false;">optimization</div>
-<div class="listing-category" onclick="window.quartoListingCategory('b3Blbi1zb3VyY2U='); return false;">open-source</div>
-</div>
-<div class="card-text listing-description delink">
-<p><i> COMANDO</i> is a flexible open-source Python package for component-oriented modeling and optimization of energy systems. Our open-source package allows to build and solve energy system models from modular components and can consider nonlinear, dynamic and discrete models.</p>
-</div>
-<div class="card-attribution card-text-small justify">
-<div class="listing-author">
-Marco Langiu, <b>David Yang Shu</b>, Florian Joseph Baader, Dominik Hering, Uwe Bau, André Xhonneux, Dirk Müller, André Bardow, Alexander Mitsos, Manuel Dahmen
-</div>
-<div class="listing-date">
-2021-05-14
-</div>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="19" data-categories="ZW5lcmd5JTIwc3lzdGVtcyUyQ2Rlc2lnbiUyQ29wZXJhdGlvbiUyQ29wdGltaXphdGlvbiUyQ0xDQSUyQ29wZW4tc291cmNl" data-listing-date-sort="1620964800000">
+<div class="g-col-1" data-index="19" data-categories="ZW5lcmd5JTIwc3lzdGVtcyUyQ2Rlc2lnbiUyQ29wZXJhdGlvbiUyQ29wdGltaXphdGlvbiUyQ0xDQSUyQ29wZW4tc291cmNl" data-listing-date-sort="1654488000000">
 <a href="https://doi.org/10.3389/fenrg.2022.884525" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" data-src="https://www.frontiersin.org/files/Articles/884525/fenrg-10-884525-HTML/image_m/fenrg-10-884525-g001.jpg" class="thumbnail-image card-img" style="height: 250px;">
+<img loading="lazy" src="../images/secmod-framework.jpg" class="thumbnail-image card-img" style="height: 250px;" alt="SecMOD workflow in four steps: define a system, define each process, optimize, and analyze the results">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -809,20 +993,111 @@ SecMOD: An Open-Source Modular Framework Combining Multi-Sector System Optimizat
 <div class="listing-category" onclick="window.quartoListingCategory('b3Blbi1zb3VyY2U='); return false;">open-source</div>
 </div>
 <div class="card-text listing-description delink">
-<p>We present the open-source modeling, optimization and life-cycle assessment framework <i>SecMOD</i> for identifzing transition pathways for sustainable multi-sector energy systems.</p>
+<p>We present the open-source modeling, optimization and life-cycle assessment framework <i>SecMOD</i> for identifying transition pathways for sustainable multi-sector energy systems.</p>
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
 Christiane Reinert, Lars Schellhas, Jacob Mannhardt, <b>David Yang Shu</b>, Andreas Kämper, Nils Baumgärtner, Sarah Deutz, André Bardow
 </div>
 <div class="listing-date">
-2021-05-14
+2022-06-06
 </div>
 </div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+CC BY 4.0, Reinert et al.
+</td>
+</tr>
+</tbody></table>
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="20" data-categories="aW5kdXN0cnklMkNlbmVyZ3klMjBzeXN0ZW1zJTJDb3BlcmF0aW9uJTJDb3B0aW1pemF0aW9u" data-listing-date-sort="1583211600000">
+<div class="g-col-1" data-index="20" data-categories="TENBJTJDZW5lcmd5JTIwc3lzdGVtcyUyQ29wdGltaXphdGlvbg==" data-listing-date-sort="1632456000000">
+<a href="https://www.youtube.com/watch?v=wXFocTL95hs" class="quarto-grid-link">
+</a><div class="quarto-grid-item card h-100 card-left"><a href="https://www.youtube.com/watch?v=wXFocTL95hs" class="quarto-grid-link">
+<p class="card-img-top">
+<img loading="lazy" src="../images/secmod-talk.jpg" class="thumbnail-image card-img" style="height: 250px;" alt="Title slide of the SecMOD talk with the logos of the SWEET PATHFNDR project partners">
+</p>
+</a><div class="card-body post-contents"><a href="https://www.youtube.com/watch?v=wXFocTL95hs" class="quarto-grid-link">
+<h5 class="no-anchor card-title listing-title">
+PATHFNDR Lunch Talk: What is “SecMOD”?
+</h5>
+<div class="listing-categories">
+<div class="listing-category" onclick="window.quartoListingCategory('TENB'); return false;">LCA</div>
+<div class="listing-category" onclick="window.quartoListingCategory('ZW5lcmd5JTIwc3lzdGVtcw=='); return false;">energy systems</div>
+<div class="listing-category" onclick="window.quartoListingCategory('b3B0aW1pemF0aW9u'); return false;">optimization</div>
+</div>
+</a><div class="card-text listing-description delink"><a href="https://www.youtube.com/watch?v=wXFocTL95hs" class="quarto-grid-link">
+</a><p><a href="https://www.youtube.com/watch?v=wXFocTL95hs" class="quarto-grid-link">Christiane Reinert and I gave a </a><a href="https://www.youtube.com/watch?v=wXFocTL95hs"> short introduction</a> to our open-source energy system modeling, optimization, and life-cycle assessment framework <a href="https://doi.org/10.3389/fenrg.2022.884525"> “SecMOD”</a>. The seminar was hosted by the <a href="https://sweet-pathfndr.ch/"> SWEET PATHFNDR</a> project sponsored by the Swiss Federal Office of Energy, which among others aims to provide feasible transition pathways for Switzerland, developing tools as well as pilot and demonstration projects.</p>
+</div>
+<div class="card-attribution card-text-small justify">
+<div class="listing-author">
+Christiane Reinert, <b>David Yang Shu</b>
+</div>
+<div class="listing-date">
+2021-09-24
+</div>
+</div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+&nbsp;
+</td>
+</tr>
+</tbody></table>
+</div>
+</div>
+</div>
+<div class="g-col-1" data-index="21" data-categories="aW5kdXN0cnklMkNlbmVyZ3klMjBzeXN0ZW1zJTJDZGVzaWduJTJDb3BlcmF0aW9uJTJDb3B0aW1pemF0aW9uJTJDb3Blbi1zb3VyY2U=" data-listing-date-sort="1620964800000">
+<a href="https://doi.org/10.1016/j.compchemeng.2021.107366" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="../images/comando-framework.png" class="thumbnail-image card-img" style="height: 250px;" alt="Graphical abstract of COMANDO: component-oriented modeling and optimization of design and operation under uncertainty">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+COMANDO: A Next-Generation Open-Source Framework for Energy Systems Optimization
+</h5>
+<div class="listing-categories">
+<div class="listing-category" onclick="window.quartoListingCategory('aW5kdXN0cnk='); return false;">industry</div>
+<div class="listing-category" onclick="window.quartoListingCategory('ZW5lcmd5JTIwc3lzdGVtcw=='); return false;">energy systems</div>
+<div class="listing-category" onclick="window.quartoListingCategory('ZGVzaWdu'); return false;">design</div>
+<div class="listing-category" onclick="window.quartoListingCategory('b3BlcmF0aW9u'); return false;">operation</div>
+<div class="listing-category" onclick="window.quartoListingCategory('b3B0aW1pemF0aW9u'); return false;">optimization</div>
+<div class="listing-category" onclick="window.quartoListingCategory('b3Blbi1zb3VyY2U='); return false;">open-source</div>
+</div>
+<div class="card-text listing-description delink">
+<p><i> COMANDO</i> is a flexible open-source Python package for component-oriented modeling and optimization of energy systems. Our open-source package allows users to build and solve energy system models from modular components and can consider nonlinear, dynamic and discrete models.</p>
+</div>
+<div class="card-attribution card-text-small justify">
+<div class="listing-author">
+Marco Langiu, <b>David Yang Shu</b>, Florian Joseph Baader, Dominik Hering, Uwe Bau, André Xhonneux, Dirk Müller, André Bardow, Alexander Mitsos, Manuel Dahmen
+</div>
+<div class="listing-date">
+2021-05-14
+</div>
+</div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+CC BY-NC-ND 4.0, Langiu et al.&nbsp;(arXiv:2102.02057)
+</td>
+</tr>
+</tbody></table>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="22" data-categories="aW5kdXN0cnklMkNlbmVyZ3klMjBzeXN0ZW1zJTJDb3BlcmF0aW9uJTJDb3B0aW1pemF0aW9u" data-listing-date-sort="1583211600000">
 <a href="https://doi.org/10.1016/j.energy.2020.117272" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="card-body post-contents">
@@ -846,14 +1121,24 @@ Nils Baumgärtner, <b>David Shu</b>, Björn Bahl, Maike Hennen, Dinah Elena Holl
 2020-03-03
 </div>
 </div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+&nbsp;
+</td>
+</tr>
+</tbody></table>
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="21" data-categories="aW5kdXN0cnklMkNlbmVyZ3klMjBzeXN0ZW1zJTJDZGVzaWduJTJDb3BlcmF0aW9uJTJDb3B0aW1pemF0aW9uJTJDb3Blbi1zb3VyY2U=" data-listing-date-sort="1580878800000">
+<div class="g-col-1" data-index="23" data-categories="aW5kdXN0cnklMkNlbmVyZ3klMjBzeXN0ZW1zJTJDZGVzaWduJTJDb3BlcmF0aW9uJTJDb3B0aW1pemF0aW9uJTJDb3Blbi1zb3VyY2U=" data-listing-date-sort="1580878800000">
 <a href="https://doi.org/10.1016/j.compchemeng.2020.106760" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" data-src="https://ars.els-cdn.com/content/image/1-s2.0-S0098135419310683-gr1.jpg" class="thumbnail-image card-img" style="height: 250px;">
+<img loading="lazy" src="../images/model-compendium.jpg" class="thumbnail-image card-img" style="height: 250px;" alt="Schematic of a sector-coupled energy system linking generation, conversion, storage, and consumption">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -878,15 +1163,22 @@ Susanne Sass, Timm Faulwasser, Dinah Elena Hollermann, Chrysoula Dimitra Kappato
 2020-02-05
 </div>
 </div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+CC BY 4.0, Sass et al.
+</td>
+</tr>
+</tbody></table>
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="22" data-categories="aW5kdXN0cnklMkNlbmVyZ3klMjBzeXN0ZW1zJTJDb3BlcmF0aW9uJTJDb3B0aW1pemF0aW9u" data-listing-date-sort="1564027200000">
+<div class="g-col-1" data-index="24" data-categories="aW5kdXN0cnklMkNlbmVyZ3klMjBzeXN0ZW1zJTJDb3BlcmF0aW9uJTJDb3B0aW1pemF0aW9u" data-listing-date-sort="1564027200000">
 <a href="https://doi.org/10.1016/B978-0-12-818634-3.50118-1" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" data-src="https://ars.els-cdn.com/content/image/1-s2.0-B9780128186343501181-f118-01-9780128186343.jpg" class="thumbnail-image card-img" style="height: 250px;">
-</p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
 From peak power prices to seasonal storage: Long-term operational optimization of energy systems by time-series decomposition
@@ -908,15 +1200,22 @@ Nils Baumgärtner, <b>David Shu</b>, Björn Bahl, Maike Hennen, André Bardow
 2019-07-25
 </div>
 </div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+&nbsp;
+</td>
+</tr>
+</tbody></table>
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="23" data-categories="aW5kdXN0cnklMkNlbmVyZ3klMjBzeXN0ZW1zJTJDZGVzaWduJTJDb3BlcmF0aW9uJTJDb3B0aW1pemF0aW9u" data-listing-date-sort="1518584400000">
+<div class="g-col-1" data-index="25" data-categories="aW5kdXN0cnklMkNlbmVyZ3klMjBzeXN0ZW1zJTJDZGVzaWduJTJDb3BlcmF0aW9uJTJDb3B0aW1pemF0aW9u" data-listing-date-sort="1518584400000">
 <a href="https://doi.org/10.1016/j.compchemeng.2018.01.023" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" data-src="https://ars.els-cdn.com/content/image/1-s2.0-S0098135418300504-gr5.jpg" class="thumbnail-image card-img" style="height: 250px;">
-</p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
 Rigorous synthesis of energy systems by decomposition via time-series aggregation
@@ -939,15 +1238,28 @@ Björn Bahl, Julian Lützow, <b>David Shu</b>, Dinah Elena Hollermann, Matthias 
 2018-02-14
 </div>
 </div>
+<table class="card-other-values">
+<tbody><tr>
+<td>
+Figure credit
+</td>
+<td class="credit">
+&nbsp;
+</td>
+</tr>
+</tbody></table>
 </div>
 </div></a>
 </div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
-<nav id="listing-pagination" class="listing-pagination" aria-label="Page Navigation">
-  <ul class="pagination"></ul>
-</nav>
-</div></main></div>
+</div>
+<div class="bored">
+<p><a href="../game/index.html" title="Take a coffee break with Grant Quest"><i class="bi bi-cup-hot" aria-hidden="true"></i> Bored?</a></p>
+</div>
+
+
+</main></div>
     </div>
   </div>
 </div>

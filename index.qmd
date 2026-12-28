@@ -1,20 +1,28 @@
 ---
 title: "David Yang Shu"
+pagetitle: "David Yang Shu"
+description-meta: "David Yang Shu is a postdoctoral associate at MIT working on carbon capture, life-cycle assessment, and the optimization of sustainable energy systems."
+toc: false
 
 about:
   id: hero-heading
   template: jolla
   image: "./profile_pic.jpg"
+  image-alt: "Portrait of David Yang Shu"
   image-shape: round
   links:
     - icon: envelope
       href: mailto:davidshu@mit.edu
+      text: Email
     - icon: linkedin
       href: https://www.linkedin.com/in/shudavid
+      text: LinkedIn
     - icon: google
       href: https://scholar.google.com/citations?user=tWMmxdUAAAAJ&hl=en&oi=ao
+      text: Google Scholar
     - icon: file-text
       href: https://orcid.org/0000-0003-4096-3883
+      text: ORCID
 
 listing:
   id: listing-placing
@@ -25,26 +33,74 @@ listing:
   categories: false
   max-description-length: 300
   date-format: iso
+  fields: [image, title, categories, description, author, date, credit]
+  field-display-names:
+    credit: "Figure credit"
   image-height: 166px
-  
 ---
 
 :::{#hero-heading}
-<div style="text-align:center"><b><span>Postdoctoral Associate</span><br></div>
-<div style="text-align:center; font-weight: normal">
-<a href="https://energy.mit.edu/">MIT Energy Initiative</a> & <a href="https://shin.mit.edu/people/">Shin Group | ChemE | MIT </a><br>
-</div>
 
-<div style="text-align:center; font-weight: normal"><br>
-Hey there! \
-I am a postdoctoral associate at MIT working on the nonlinear optimal design of carbon capture units under uncertainty and reducing emissions from hard-to-abate industries. My research spans environmental life-cycle assessment, process optimization, and sustainable system design, with applications in carbon capture and storage technologies and the broader energy transition. \
-In my doctoral studies at ETH Zurich (Switzerland), I investigated the design and operation of net-zero energy systems employing multi-criterial optimization to evaluate trade-offs between economic and environmental objectives. I further applied bilevel optimization to model market interactions in the energy transition. \
-In my research, I have contributed to the Horizon 2020 project <a href="https://cordis.europa.eu/project/id/838031"> DMX™ Demonstration in Dunkirk (3D)</a> by performing life-cycle assessments for full-scale CCUS supply chains. I also evaluated the sustainability of carbon dioxide transport in the Swiss demonstration project <a href="https://www.demoupcarma.ethz.ch/en/home/"> DemoUpCARMA</a>, in which we captured and transported CO~2~ all the way fom Switzerland to Iceland for geological storage in basaltic rock. Currently, I am working on the techno-economic and life-cycle assessment of carbon capture technologies and on their process-level design using GPU-accelerated optimization methods within projects funded by the Future Energy System Center and the U.S. Department of Energy.\
-Interested in my research? Let me know, I am happy chat!
-</div>
+::: {.position}
+**Postdoctoral Associate**\
+[MIT Energy Initiative](https://energy.mit.edu/) & [Shin Group | ChemE | MIT](https://shin.mit.edu/people/)
+:::
 
-<br><div style="text-align:center;margin-bottom:10px">
-<a href=publications/index.qmd style="text-decoration:none; color:black; hover:blue; font-family: Helvetia, Arial, sans-serif;"> <b>Recent Publications & News</b></a></div>
+::: {.bio}
+Hey there!
 
+I am a postdoctoral associate at MIT working on the nonlinear optimal design of carbon capture units under uncertainty and reducing emissions from hard-to-abate industries. My research spans environmental life-cycle assessment, process optimization, and sustainable system design, with applications in carbon capture and storage technologies and the broader energy transition.
 
-<!-- :::{#listing-placing} -->
+Currently, I am working on the techno-economic and life-cycle assessment of carbon capture technologies and on their process-level design using GPU-accelerated optimization methods within projects funded by the Future Energy Systems Center and the U.S. Department of Energy.
+
+In my doctoral studies at ETH Zurich (Switzerland), I investigated the design and operation of net-zero energy systems employing multi-criteria optimization to evaluate trade-offs between economic and environmental objectives. I further applied bilevel optimization to model market interactions in the energy transition.
+
+I have contributed to the Horizon 2020 project [DMX™ Demonstration in Dunkirk (3D)](https://cordis.europa.eu/project/id/838031) by performing life-cycle assessments for full-scale CCUS supply chains. I also evaluated the sustainability of carbon dioxide transport in the Swiss demonstration project [DemoUpCARMA](https://www.demoupcarma.ethz.ch/en/home/), in which we captured and transported CO~2~ all the way from Switzerland to Iceland for geological storage in basaltic rock.
+
+Interested in my research? Let me know, I am happy to chat!
+:::
+
+:::
+
+## Research {.recent-heading}
+
+::: {.grid .research}
+
+::: {.g-col-12 .g-col-md-4}
+**Sustainable process design**
+
+I model and optimize processes such as carbon capture to reduce their cost and environmental impact.
+
+*Selected work:* [carbon capture in steel production](https://doi.org/10.1016/j.ijggc.2025.104396), [direct air capture](https://doi.org/10.1016/j.checir.2026.100041)
+:::
+
+::: {.g-col-12 .g-col-md-4}
+**Energy system transitions**
+
+I optimize how sector-coupled energy systems can reach net-zero emissions, from industrial sites to Europe.
+
+*Selected work:* [role of carbon capture and storage](https://doi.org/10.1016/j.rser.2023.113246), [market interactions](https://doi.org/10.1016/j.isci.2024.110168)
+:::
+
+::: {.g-col-12 .g-col-md-4}
+**Sustainability across scales**
+
+I develop open-source tools and data that connect optimization with life-cycle assessment and planetary boundaries.
+
+*Selected work:* [SecMOD](https://doi.org/10.3389/fenrg.2022.884525), [planetary-boundary factors](https://doi.org/10.1038/s41597-026-07797-w)
+:::
+
+:::
+
+::: {.bored}
+[`<i class="bi bi-cup-hot" aria-hidden="true"></i>`{=html} Bored?](game/index.qmd){title="Take a coffee break with Grant Quest"}
+:::
+
+## Recent publications and news {.recent-heading}
+
+:::{#listing-placing}
+:::
+
+::: {.recent-links}
+[All publications and news](publications/index.qmd)
+:::

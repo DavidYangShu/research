@@ -4,6 +4,7 @@ project:
 
 website:
   title: "David Yang Shu | Research"
+  description: "Research by David Yang Shu on carbon capture, life-cycle assessment, and the optimization of sustainable energy systems."
   image: "preview.png"
   site-url: https://davidyangshu.github.io/research/
   navbar:

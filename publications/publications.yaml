@@ -1,6 +1,6 @@
 - title: Rigorous synthesis of energy systems by decomposition via time-series aggregation
   path: https://doi.org/10.1016/j.compchemeng.2018.01.023
-  image: https://ars.els-cdn.com/content/image/1-s2.0-S0098135418300504-gr5.jpg
+  image:
   description: >
     Designing multi-energy systems involves large time series resulting in complex large-scale optimization problems. Here, we propose a decomposition method based on time series aggregation that rigorously solves the design problem within a specified optimality gap.
   categories: [industry, energy systems, design, operation, optimization]
@@ -9,7 +9,7 @@
 
 - title: "From peak power prices to seasonal storage: Long-term operational optimization of energy systems by time-series decomposition"
   path: https://doi.org/10.1016/B978-0-12-818634-3.50118-1
-  image: https://ars.els-cdn.com/content/image/1-s2.0-B9780128186343501181-f118-01-9780128186343.jpg
+  image:
   description: >
     Scheduling problems for multi-energy systems with time coupling constraints result in large-scale optimization problems. Here, we propose a time series decomposition method to obtain near optimal schedules.
   categories: [industry, energy systems, operation, optimization]
@@ -18,7 +18,9 @@
 
 - title: "Model compendium, data, and optimization benchmarks for sector-coupled energy systems"
   path: https://doi.org/10.1016/j.compchemeng.2020.106760
-  image: https://ars.els-cdn.com/content/image/1-s2.0-S0098135419310683-gr1.jpg
+  image: "/images/model-compendium.jpg"
+  credit: "CC BY 4.0, Sass et al."
+  image-alt: "Schematic of a sector-coupled energy system linking generation, conversion, storage, and consumption"
   description: >
     A model compendium, realistic data sets, and two case studies for an industrial and a research campus energy system are presented. The case studies serve as open-source benchmarks for methods in the design and operational optimization of multi-energy systems.
   categories: [industry, energy systems, design, operation, optimization, open-source]
@@ -27,97 +29,81 @@
 
 - title: "DeLoop: Decomposition-based Long-term operational optimization of energy systems with time-coupling constraints"
   path: https://doi.org/10.1016/j.energy.2020.117272
-  image: 
+  image:
   description: >
     Time coupling is common in renewable multi-energy systems, resulting in hard-to-solve large-scale operational optimization problems. Here, we propose the <i>DeLoop</i> method to generate near optimal long-term schedules via decomposition.
   categories: [industry, energy systems, operation, optimization]
   author: "Nils Baumgärtner, <b>David Shu</b>, Björn Bahl, Maike Hennen, Dinah Elena Hollermann, André Bardow"
   date: 2020-03-03
-  
+
 - title: "COMANDO: A Next-Generation Open-Source Framework for Energy Systems Optimization"
   path: https://doi.org/10.1016/j.compchemeng.2021.107366
-  image: https://ars.els-cdn.com/content/image/1-s2.0-S0098135421001447-fx1_lrg.jpg
+  image: "/images/comando-framework.png"
+  credit: "CC BY-NC-ND 4.0, Langiu et al. (arXiv:2102.02057)"
+  image-alt: "Graphical abstract of COMANDO: component-oriented modeling and optimization of design and operation under uncertainty"
   description: >
-    <i> COMANDO</i> is a flexible open-source Python package for component-oriented modeling and optimization of energy systems. Our open-source package allows to build and solve energy system models from modular components and can consider nonlinear, dynamic and discrete models.
+    <i> COMANDO</i> is a flexible open-source Python package for component-oriented modeling and optimization of energy systems. Our open-source package allows users to build and solve energy system models from modular components and can consider nonlinear, dynamic and discrete models.
   categories: [industry, energy systems, design, operation, optimization, open-source]
   author: "Marco Langiu, <b>David Yang Shu</b>, Florian Joseph Baader, Dominik Hering, Uwe Bau, André Xhonneux, Dirk Müller, André Bardow, Alexander Mitsos, Manuel Dahmen"
   date: 2021-05-14
 
 - title: "SecMOD: An Open-Source Modular Framework Combining Multi-Sector System Optimization and Life-Cycle Assessment"
   path: https://doi.org/10.3389/fenrg.2022.884525
-  image: https://www.frontiersin.org/files/Articles/884525/fenrg-10-884525-HTML/image_m/fenrg-10-884525-g001.jpg
+  image: "/images/secmod-framework.jpg"
+  credit: "CC BY 4.0, Reinert et al."
+  image-alt: "SecMOD workflow in four steps: define a system, define each process, optimize, and analyze the results"
   description: >
-    We present the open-source modeling, optimization and life-cycle assessment framework <i>SecMOD</i> for identifzing transition pathways for sustainable multi-sector energy systems. 
+    We present the open-source modeling, optimization and life-cycle assessment framework <i>SecMOD</i> for identifying transition pathways for sustainable multi-sector energy systems.
   categories: [energy systems, design, operation, optimization, LCA, open-source]
   author: "Christiane Reinert, Lars Schellhas, Jacob Mannhardt, <b>David Yang Shu</b>, Andreas Kämper, Nils Baumgärtner, Sarah Deutz, André Bardow"
-  date: 2021-05-14
-
-- title: "PATHFNDR Lunch Talk: What is “SecMOD”?"
-  path: https://www.youtube.com/watch?v=wXFocTL95hs
-  image: "/SecMOD.jpg"
-  description: >
-    Christiane Reinert and I gave a <a href="https://www.youtube.com/watch?v=wXFocTL95hs"> short introduction</a> to our open-source energy system modeling, optimization, and life-cycle assessment framework <a href="https://doi.org/10.3389/fenrg.2022.884525"> “SecMOD”</a>. The seminar was hosted by the <a href="https://sweet-pathfndr.ch/"> SWEET PATHFNDR</a> project  sponsored by the Swiss Federal Office of Energy, which among others aims to provide feasible transition pathways for Switzerland, developing tools as well as pilot and demonstration projects.
-  categories: [LCA, energy systems, opimization]
-  author: "Christiane Reinert, <b>David Yang Shu</b>"
-  date: 2021-09-24
+  date: 2022-06-06
 
 - title: "Insights from Life-Cycle Assessment of the Carbon Capture and Storage Supply Chain from the DMX™ Demonstration in Dunkirk (3D) Project"
   path: https://dx.doi.org/10.2139/ssrn.4278568
-  image: 
+  image:
   description: >
-    Here, we conduct an LCA of a megaton-scale CCS supply chain designed within the Horizon 2020 project DMX™ Demonstration in Dunkirk (3D). The LCA is based on engineering studies for a CCS supply chain for a steel production plant in Northern France. 
+    Here, we conduct an LCA of a megaton-scale CCS supply chain designed within the Horizon 2020 project DMX™ Demonstration in Dunkirk (3D). The LCA is based on engineering studies for a CCS supply chain for a steel production plant in Northern France.
   categories: [CCS, LCA, industry, demonstration]
   author: "<b>David Yang Shu</b>, Helen Bewi Komesse, Sandra Beauchet, Ludger Leenders, Fabrice Devaux, Vania Santos Moreau, André Bardow"
   date: 2022-11-16
 
 - title: "The role of carbon capture and storage to achieve net-zero energy systems: Trade-offs between economics and the environment"
   path: https://doi.org/10.1016/j.rser.2023.113246
-  image: https://ars.els-cdn.com/content/image/1-s2.0-S1364032123001028-gr3.jpg
+  image: "/images/ccs-net-zero.jpg"
+  credit: "CC BY 4.0, Shu et al."
+  image-alt: "Greenhouse gas emissions and captured carbon dioxide from 2016 to 2045 for a cost-minimizing and a storage-minimizing scenario"
   description: >
     We investigate the tradeoff between environment and economics in the transition to net-zero, focusing on the unique role of carbon capture and storage within a transitioning energy system.
   categories: [industry, energy systems, CCS, LCA, optimization]
   author: "<b>David Yang Shu</b>, Sarah Deutz, Benedikt Alexander Winter, Nils Baumgärtner, Ludger Leenders, André Bardow"
   date: 2023-03-20
-  
-- title: "The 3D project and the environmental assessment of carbon capture and storage supply chains"
-  path: https://www.youtube.com/watch?v=2bZgOsL-7vQ
-  image: "/3D.jpg"
-  description: >
-    How do carbon capture, transport, and storage projects perform from an environmental perspective? In this video, project leader Vania Santos-Moreau (IFPEN) and I present the Horizon 2020 project <a href=https://3d-ccus.com/>DMX™ Demonstration in Dunkirk (3D)</a> and what our research shows on its environmental performance. 
-  categories: [industry, energy systems, CCS, LCA, optimization]
-  author: "Vania Santos-Moreau, <b>David Yang Shu</b>"
-  date: 2023-03-14
 
 - title: "Towards Designing Sector-Coupled Energy Systems Within Planetary Boundaries"
   path: https://doi.org/10.69997/sct.126329
-  image: "/PB.jpg"
+  image: "/images/planetary-boundaries.jpg"
+  credit: "CC BY-SA 4.0, Shu et al."
+  image-alt: "Bar chart of the share of each planetary boundary occupied in 2045 for three energy system designs, compared with 2016"
   description: >
-     We assess net-zero sector-coupled energy system designs within the planetary boundaries framework for absolute environmental sustainability. Our assessment reveals that transitioning to net-zero reduces many environmental impacts, but may still leave planetary boundaries transgressed. 
+     We assess net-zero sector-coupled energy system designs within the planetary boundaries framework for absolute environmental sustainability. Our assessment reveals that transitioning to net-zero reduces many environmental impacts, but may still leave planetary boundaries transgressed.
   categories: [energy systems, CCS, LCA, optimization]
   author: "<b>David Yang Shu</b>, Jan Hartmann, Christian Zibunas, Nils Baumgärtner, Niklas von der Assen, André Bardow"
   date: 2024-08-16
-  
+
 - title: "Design and Operation of Sustainable Net-Zero Energy Systems"
   path: https://doi.org/10.3929/ethz-b-000692837
   image: "/preview.png"
+  image-alt: "Illustration for the doctoral thesis showing industry, energy systems, and the environment on a stylized tree"
   description: >
-    In my doctoral thesis, I investigate the role of carbon capture, removal, and storage technologies in contribute to the transition to net-zero. We consider industry with hard-to-abate emissions, the operation and the design of energy systems, and the environmental impacts of the transition.
+    In my doctoral thesis, I investigate the role of carbon capture, removal, and storage technologies in the transition to net-zero. We consider industry with hard-to-abate emissions, the operation and the design of energy systems, and the environmental impacts of the transition.
   categories: [energy systems, industry, CCS, LCA, optimization]
-  author: "David Yang Shu"
-  date: 2024-08-24
-  
-- title: "Finally defended!"
-  path: https://www.linkedin.com/feed/update/urn:li:activity:7237479078264504320/
-  image: "/defense.jpg"
-  description: >
-    I thank the examination committee, Andrea Ramírez Ramírez and Marco Mazzotti, and in particular, André Bardow for the guidance and for creating an extremely supportive learning environment at the EPSE group. Special thanks to my colleagues, friends, and family for their support. It was very fun🎉!
-  categories: [news]
   author: "David Yang Shu"
   date: 2024-08-24
 
 - title: "Overcoming the central planner approach – Bilevel optimization of the European energy transition"
-  path: https://doi.org/10.3929/ethz-b-000692837
-  image: https://www.cell.com/cms/10.1016/j.isci.2024.110168/asset/f69ae5f3-a38c-49de-b790-6ebc65859f7b/main.assets/gr1_lrg.jpg
+  path: https://doi.org/10.1016/j.isci.2024.110168
+  image: "/images/bilevel-transition.jpg"
+  credit: "CC BY 4.0, Shu et al."
+  image-alt: "Map of Europe showing installed power generation capacities by technology and the connecting power lines"
   description: >
     We model distributed decision making in the transition to net-zero energy systems via bilevel optimization. By comparing the results of the transition to a model following the central planner approach, we find that neglecting stakeholder representation in energy system models can result in miscalculations of the need for capacity expansion.
   categories: [energy systems, LCA, optimization]
@@ -126,34 +112,31 @@
 
 - title: "Flexibility from industrial demand-side management in net-zero sector-coupled national energy systems"
   path: https://doi.org/10.3389/fenrg.2024.1443506
-  image: https://www.frontiersin.org/files/Articles/1443506/fenrg-12-1443506-HTML/image_m/fenrg-12-1443506-g001.jpg
+  image: "/images/demand-side-management.jpg"
+  credit: "CC BY 4.0, Mayer et al."
+  image-alt: "Schematic of the Swiss energy system from imports and resources through conversion and storage to demands"
   description: >
-    Using a generic, process-agnostic model, we determine the value of industrial demand-side management within larger energy systems. We show that demand-side management can reduce total energy system costs by up to 4.4% or 20% of industry-related energy costs. However, the value of demand-side management  depends on the system’s flexibility alternatives. 
+    Using a generic, process-agnostic model, we determine the value of industrial demand-side management within larger energy systems. We show that demand-side management can reduce total energy system costs by up to 4.4% or 20% of industry-related energy costs. However, the value of demand-side management depends on the system’s flexibility alternatives.
   categories: [energy systems, industry, optimization]
   author: "Patricia Mayer, Mario Heer, <b>David Yang Shu</b>, Nik Zielonka, Ludger Leenders, Florian Joseph Baader, André Bardow"
   date: 2024-07-18
 
-- title: "Gordon Research Conference on CCUS in Les Diablerets"
-  path: https://www.research-collection.ethz.ch/handle/20.500.11850/616446
-  image: "/GRC.jpg"
-  description: >
-    We had fun and great speakers at the GRC conference on CCUS that our group from ETH organized in Les Diablerets. On top of that our work on <i>The role of carbon capture & storage to achieve net-zero energy systems</i> was elected for the best poster award by the conference participants.
-  categories: [news]
-  author: "<b>David Yang Shu</b>, Sarah Deutz, Jan Hartmann, Benedikt Winter, Nils Baumgärtner, Ludger Leenders, André Bardow"
-  date: 2023-05-31
-
 - title: "How to transport carbon dioxide with minimal environmental impacts today and tomorrow?"
   path: https://doi.org/10.1016/j.jclepro.2025.145659
-  image: "https://ars.els-cdn.com/content/image/1-s2.0-S0959652625010091-ga1_lrg.jpg"
+  image: "/images/co2-transport-lca.jpg"
+  credit: "CC BY 4.0, Nöhl et al."
+  image-alt: "Graphical abstract: inventory data and future scenarios lead to a ranking of transport modes, with pipelines having the lowest impact"
   description: >
-    In this publication, we investigate the prospective environmental impacts of carbon dioxide transport methods in detail. Moving towards a future with large-scale carbon capture infrastructure, it is important to understand potential impacts and tradeoffs associated with carbon dioxide transport. 
+    In this publication, we investigate the prospective environmental impacts of carbon dioxide transport methods in detail. Moving towards a future with large-scale carbon capture infrastructure, it is important to understand potential impacts and tradeoffs associated with carbon dioxide transport.
   categories: [CCS, LCA]
   author: "Julian Nöhl, Johannes Burger, Pauline Oeuvray, Viola Becattini, Jan Seiler, <b>David Yang Shu</b>, Marco Mazzotti, André Bardow"
   date: 2025-05-04
 
 - title: "Demonstration of the DMX™ technology for carbon capture and storage in steel production: An environmental assessment"
   path: https://doi.org/10.1016/j.ijggc.2025.104396
-  image: "https://ars.els-cdn.com/content/image/1-s2.0-S1750583625000945-gr1_lrg.jpg"
+  image: "/images/dmx-steel-lca.jpg"
+  credit: "CC BY 4.0, Shu et al."
+  image-alt: "Process diagram of the DMX carbon capture process with absorber, decanter, and stripper"
   description: >
     We investigated a megatonne-scale CCS supply chain applied to a steel plant. The study, based on detailed data generated in the <i>DMX™ Demonstration in Dunkirk</i> project, finds high life-cycle CCS efficiencies due to the low greenhouse-gas-intensity of local energy supply and efficient offshore transport. However, CCS must be considered within a portfolio of decarbonization strategies.
   categories: [CCS, LCA, industry]
@@ -162,7 +145,9 @@
 
 - title: "Transition pathways to electrified chemical production within sector-coupled national energy systems"
   path: https://doi.org/10.1039/D5EE01118C
-  image: https://rscj.silverchair-cdn.com/rscj/content_public/journal/ee/18/16/10.1039_d5ee01118c/1/d5ee01118c-ga.png?Expires=1786477189&Signature=gPTbK8CukNklY1NEBvFeCYSYodWTOrjAYEAI-LfHZ3mitIhdYhSUK~k3E-KJUI~7ciKOXL7j7GwzNOgU2DoCxdsCZ6arQ2vIogKnkc8lYsdUbjvsz3mkjXVplZPKC0SLyLf3jbyWhgTezXR90mq7LKw0GpkLe63VleRJR9MVpbnT6M2nVe18yvvhTZv8dqAo5rpWXz0lcbr0P0y4psb7mjlIAE-n6bzlw~ZBpbDTeZwVbBp9F0adAL04ItKJCQKrK9UA7A-mC0ozUEqOFjYr4PRIvLGvPY7-rTa1M6SjTl762qY8U8YZCklj2~k527VCPfHJ7l0TkPKqjP9FW0YNPg__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+  image: "/images/chemical-transition.jpg"
+  credit: "CC BY 3.0, Mayer et al."
+  image-alt: "Schematic of the processes in the chemical industry model, from feedstocks to base and high-value chemicals"
   description: >
     We investigated how the chemical industry can transition to net-zero emissions within a sector-coupled national energy system. Our findings show that electrification of chemical production happens later than in other sectors, beginning with methanol and progressing through ammonia, olefins, and aromatics. During the transition, a partially electrified, diversified chemical industry provides system flexibility and supports the integration of intermittent renewable energy.
   categories: [energy systems, industry, optimization]
@@ -171,47 +156,112 @@
 
 - title: "An Ecosystem of Carbon Dioxide Removal Reviews - Part 1: Direct Air CO2 Capture and Storage"
   path: https://doi.org/10.1039/D5EE01732G
-  image: "/DAC.jpg"
+  image: "/images/dac-review.jpg"
+  credit: "CC BY 3.0, Van der Spek et al."
+  image-alt: "Line chart of the climate change impact of direct air capture and storage against the greenhouse gas intensity of electricity"
   description: >
     We have contributed to this review on direct air CO₂ capture and storage, a key technology for carbon dioxide removal that will be essential in achieving and sustaining net-zero emissions. The review synthesizes current knowledge on DACCS, covering technology status, technoeconomic and environmental performance, policy, equity, public perception, and monitoring. It highlights that large-scale deployment of DACCS will require sustained government support, akin to the subsidies that enabled renewable energy expansion.
   categories: [CCS, industry, LCA]
   author: "Mijndert Van der Spek, André Bardow, Chad M. Baum, Vittoria Bolongaro, Vincent Dufour-Décieux, Carla Esch, Livia Fritz, Susana García, Christiane Hamann, Dianne Hondeborg, Ali Kiani, Sarah Lueck, Shrey Kalpeshkumar Patel, Shing Bo Peh, Maxwell Pisciotta, Peter Psarras, Tim Repke, Paola Alejandra Sáenz-Cavazos, Ingrid Schulte, <b>David Yang Shu</b>, Qingdian Shu, Benjamin Kenneth Sovacool, Jessica Strefler, Sara Vallejo Castaño, Jin-Yu Wang, Matthias Wessling, Jennifer Wilcox, John Young, Jan Christoph Minx"
   date: 2025-10-01
 
-- title: "MIT PSE Seminar: Environmental life-cycle assessment for sustainable energy systems"
-  path: https://pse-seminar.mit.edu/seminars/shu/
-  image: "/pse-seminar.jpg"
-  description: >
-    Join my talk on life-cycle assessment for sustainable energy systems at the MIT PSE seminar on October 9, 2025. In this talk, I will share insights from two demonstrator projects that explore the environmental impacts of carbon capture and storage supply chains. We further discuss how integrating process-level environmental assessments into broader system-level analyses can reveal system-wide knock-on effects. Checkout the other talks we have organized for you in the <a href="https://pse-seminar.mit.edu/">MIT PSE seminar series</a>. 
-  categories: [news]
-  author: "<b>David Yang Shu</b>"
-  date: 2025-10-09
-
 - title: "Beyond pipelines: Multi-modal CO₂ transport enables timely CO₂ capture, transport, and storage deployment"
   path: https://doi.org/10.1016/j.ijggc.2026.104698
-  image: "https://ars.els-cdn.com/content/image/1-s2.0-S1750583626001301-ga1_lrg.jpg"
+  image: "/images/multimodal-co2-transport.jpg"
+  credit: "CC BY 4.0, Burger et al."
+  image-alt: "Graphical abstract: multi-modal transport scales up carbon dioxide networks faster than pipelines alone"
   description: >
     In this publication, we investigate how slow CO₂ pipeline deployment could affect capture, transport, and storage value chains. Using a CO₂ transport network optimization model, we introduce pipeline diffusion limits and apply them to our case study of Switzerland. Our results show that limited expansion rates could cause a 9% CO₂ sequestration deficit. We further demonstrate that non-pipeline transport can overcome these limits to meet policy goals with limited cost increases, making multi-modal transport a robust alternative to relying solely on pipelines.
-  categories: [CCS, industry, Optimization]
+  categories: [CCS, industry, optimization]
   author: "Johannes Burger, <b>David Yang Shu</b>, André Bardow, Giovanni Sansavini"
   date: 2026-06-03
 
-
 - title: "Life cycle assessment of solid calcium-looping direct air capture and its synergistic dual use for net-negative cement"
   path: https://doi.org/10.1016/j.checir.2026.100041
-  image: "https://ars.els-cdn.com/content/image/1-s2.0-S305129482600037X-gr1_lrg.jpg"
+  image: "/images/calcium-looping-dac.jpg"
+  credit: "CC BY 4.0, Bolongaro et al."
+  image-alt: "System boundaries of the calcium-looping direct air capture assessment, from feedstock and electricity to storage"
   description: >
-    Here, we assess calcium-looping direct air carbon capture and storage through a prospective life cycle assessment based on primary commercial-scale data. We show that the technology can deliver 85–96 % net carbon removal efficiency by 2050 while remaining within global sustainability boundaries. The effectiveness hinges once again on the availability of low-carbon electricity. We further identify a pathway to transform cement production into a net-negative process via  calcium-looping DACCS, thus strengthening industrial decarbonization using existing industrial supply chains.
+    Here, we assess calcium-looping direct air carbon capture and storage through a prospective life cycle assessment based on primary commercial-scale data. We show that the technology can deliver 85–96 % net carbon removal efficiency by 2050 while remaining within global sustainability boundaries. The effectiveness hinges once again on the availability of low-carbon electricity. We further identify a pathway to transform cement production into a net-negative process via calcium-looping DACCS, thus strengthening industrial decarbonization using existing industrial supply chains.
   categories: [CCS, industry, LCA]
   author: "Vittoria Bolongaro, <b>David Yang Shu</b>, Noah McQueen, André Bardow"
   date: 2026-06-04
 
-
 - title: "Allocation and characterisation factors for absolute environmental sustainability assessment"
   path: https://doi.org/10.1038/s41597-026-07797-w
-  image: "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41597-026-07797-w/MediaObjects/41597_2026_7797_Fig1_HTML.png"
+  image: "/images/aesa-factors.jpg"
+  credit: "CC BY 4.0, Hartmann et al."
+  image-alt: "Histogram of the percentage deviations between characterization factors of this dataset and those of an earlier study"
   description: >
-    In this publications, we provide data and methods to implement planetary-boundaries-based absolute environmental sustainability assessments. In particular, we descibe how to come up with allocation factors for economic sectors within specified regions and how characterization factors can be implemented with ecoinvent within the Brightway2 environment. We hope that this publication will support the community in sustainability research.
+    In this publication, we provide data and methods to implement planetary-boundaries-based absolute environmental sustainability assessments. In particular, we describe how to come up with allocation factors for economic sectors within specified regions and how characterization factors can be implemented with ecoinvent within the Brightway2 environment. We hope that this publication will support the LCA community in performing absolute sustainability assessments.
   categories: [LCA, open-source]
   author: "Jan Marcus Hartmann, <b>David Yang Shu</b>, André Bardow, Niklas von der Assen"
   date: 2026-07-04
+
+- title: "PATHFNDR Lunch Talk: What is “SecMOD”?"
+  path: https://www.youtube.com/watch?v=wXFocTL95hs
+  image: "/images/secmod-talk.jpg"
+  image-alt: "Title slide of the SecMOD talk with the logos of the SWEET PATHFNDR project partners"
+  description: >
+    Christiane Reinert and I gave a <a href="https://www.youtube.com/watch?v=wXFocTL95hs"> short introduction</a> to our open-source energy system modeling, optimization, and life-cycle assessment framework <a href="https://doi.org/10.3389/fenrg.2022.884525"> “SecMOD”</a>. The seminar was hosted by the <a href="https://sweet-pathfndr.ch/"> SWEET PATHFNDR</a> project sponsored by the Swiss Federal Office of Energy, which among others aims to provide feasible transition pathways for Switzerland, developing tools as well as pilot and demonstration projects.
+  categories: [LCA, energy systems, optimization]
+  author: "Christiane Reinert, <b>David Yang Shu</b>"
+  date: 2021-09-24
+
+- title: "The 3D project and the environmental assessment of carbon capture and storage supply chains"
+  path: https://www.youtube.com/watch?v=2bZgOsL-7vQ
+  image: "/images/3d-project.jpg"
+  image-alt: "Title slide of the DMX Demonstration in Dunkirk (3D) project presentation with a photo of the pilot plant"
+  description: >
+    How do carbon capture, transport, and storage projects perform from an environmental perspective? In this video, project leader Vania Santos-Moreau (IFPEN) and I present the Horizon 2020 project <a href=https://3d-ccus.com/>DMX™ Demonstration in Dunkirk (3D)</a> and what our research shows on its environmental performance.
+  categories: [industry, energy systems, CCS, LCA, optimization]
+  author: "Vania Santos-Moreau, <b>David Yang Shu</b>"
+  date: 2023-03-14
+
+- title: "Finally defended!"
+  path: https://www.linkedin.com/feed/update/urn:li:activity:7237479078264504320/
+  image: "/images/defense.jpg"
+  image-alt: "David Yang Shu holding a handmade doctoral hat after the defense"
+  description: >
+    I thank the examination committee, Andrea Ramírez Ramírez and Marco Mazzotti, and in particular, André Bardow for the guidance and for creating an extremely supportive learning environment at the EPSE group. Special thanks to my colleagues, friends, and family for their support. It was very fun🎉!
+  categories: [news]
+  author: "David Yang Shu"
+  date: 2024-08-24
+
+- title: "Gordon Research Conference on CCUS in Les Diablerets"
+  path: https://www.research-collection.ethz.ch/handle/20.500.11850/616446
+  image: "/images/grc-conference.jpg"
+  image-alt: "Group photo of conference participants around a cow statue with the letters GRC in Les Diablerets"
+  description: >
+    We had fun and great speakers at the GRC conference on CCUS that our group from ETH organized in Les Diablerets. On top of that our work on <i>The role of carbon capture & storage to achieve net-zero energy systems</i> was selected for the best poster award by the conference participants.
+  categories: [news]
+  author: "<b>David Yang Shu</b>, Sarah Deutz, Jan Hartmann, Benedikt Winter, Nils Baumgärtner, Ludger Leenders, André Bardow"
+  date: 2023-05-31
+
+- title: "MIT PSE Seminar: Environmental life-cycle assessment for sustainable energy systems"
+  path: https://pse-seminar.mit.edu/seminars/shu/
+  image: "/images/pse-seminar.jpg"
+  image-alt: "Title slide of the MIT PSE seminar talk on environmental life-cycle assessment for sustainable energy systems"
+  description: >
+    Join my talk on life-cycle assessment for sustainable energy systems at the MIT PSE seminar on October 9, 2025. In this talk, I will share insights from two demonstrator projects that explore the environmental impacts of carbon capture and storage supply chains. We further discuss how integrating process-level environmental assessments into broader system-level analyses can reveal system-wide knock-on effects. Check out the other talks we have organized for you in the <a href="https://pse-seminar.mit.edu/">MIT PSE seminar series</a>.
+  categories: [news]
+  author: "<b>David Yang Shu</b>"
+  date: 2025-10-09
+
+- title: "DIN SPEC 91508: Requirements for the Life Cycle Assessment of CCU- and CCS-Technologies"
+  path: https://doi.org/10.31030/3600842
+  description: >
+    I had the opportunity to contribute to this DIN SPEC, which defines requirements for the life-cycle assessment of carbon capture and utilization (CCU) and carbon capture and storage (CCS) technologies. The document complements the ISO 14000 series and is available in German and English.
+  categories: [CCS, LCA, industry]
+  author: "Volker Sick, Tim Langhorst, André Bardow, Jan Seiler, <b>David Yang Shu</b>, Matthias Stratmann"
+  date: 2025-04-01
+
+- title: "ETH Medal for my doctoral thesis"
+  path: https://doi.org/10.3929/ethz-b-000692837
+  image: "/preview.png"
+  image-alt: "Illustration for the doctoral thesis showing industry, energy systems, and the environment on a stylized tree"
+  description: >
+    My doctoral thesis <i>Design and Operation of Sustainable Net-Zero Energy Systems</i> was awarded the ETH Medal, with which ETH Zurich recognizes outstanding doctoral theses. The thesis investigates the role of carbon capture, removal, and storage in the transition to net-zero.
+  categories: [news]
+  author: "<b>David Yang Shu</b>"
+  date: 2026-01-23

@@ -1,4 +1,222 @@
-/* css styles */
-p {
-  font-family: Helvetia, Arial, sans-serif;
+/* Show whole figures in the cards instead of cropping them */
+.quarto-grid-item .card-img-top img.thumbnail-image {
+  object-fit: contain;
+  background-color: #fff;
+}
+
+/* Homepage */
+.position {
+  text-align: center;
+}
+
+.bio {
+  max-width: 44rem;
+  margin: 1.5rem auto 0;
+  text-align: left;
+}
+
+.recent-heading,
+.recent-links {
+  text-align: center;
+}
+
+.recent-links {
+  margin: 1.5rem 0;
+}
+
+/* Discreet licence note of the card figures */
+.quarto-grid-item .card-other-values {
+  width: auto;
+  margin: 0.25rem 0 0 auto;
+  font-size: 0.65rem;
+  color: #6c757d;
+}
+
+.quarto-grid-item .card-other-values td {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+}
+
+.quarto-grid-item .card-other-values td:first-child {
+  display: none;
+}
+
+.research {
+  margin-bottom: 1.5rem;
+}
+
+.bored {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.bored a {
+  color: #6c757d;
+  text-decoration: none;
+}
+
+.bored a:hover,
+.bored a:focus-visible {
+  color: #7a4a24;
+  text-decoration: underline;
+}
+
+/* Grant Quest */
+.gq {
+  max-width: 960px;
+  margin: 0 auto 1.5rem;
+}
+
+.gq canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 768 / 416;
+  border-radius: 8px;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.gq-pad {
+  display: none;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.gq-pad button {
+  flex: 1;
+  min-height: 4rem;
+  border: 0;
+  border-radius: 8px;
+  background: #33415c;
+  color: #fff;
+  font-size: 1.25rem;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.gq-pad .gq-jump {
+  flex: 2;
+  background: #7a4fd0;
+}
+
+.gq-help {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem 1.5rem;
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.gq-help button {
+  border: 1px solid #6c757d;
+  border-radius: 4px;
+  background: none;
+  color: inherit;
+  padding: 0.1rem 0.6rem;
+}
+
+@media (pointer: coarse) {
+  .gq-pad {
+    display: flex;
+  }
+
+  .gq-help span {
+    display: none;
+  }
+}
+
+.gq-pad button:disabled {
+  opacity: 0.35;
+}
+
+.gq-panels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+
+.gq-panels h2 {
+  margin-top: 0;
+  font-size: 1.25rem;
+}
+
+.gq-avatar {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.gq-avatar > div:first-child {
+  flex: 0 0 130px;
+  text-align: center;
+}
+
+.gq-avatar > div:last-child {
+  flex: 1;
+  min-width: 0;
+}
+
+.gq #gq-preview {
+  width: 130px;
+  aspect-ratio: 190 / 230;
+  margin-bottom: 0.5rem;
+  background: #d9eef8;
+  cursor: default;
+}
+
+.gq-avatar label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.gq-avatar fieldset {
+  margin-bottom: 0.5rem;
+}
+
+.gq-avatar legend {
+  float: none;
+  margin-bottom: 0.15rem;
+  font-size: 0.875rem;
+}
+
+.gq-avatar input[type="radio"] {
+  appearance: none;
+  width: 1.6rem;
+  height: 1.6rem;
+  margin: 0 0.35rem 0 0;
+  border: 1px solid #6c757d;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.gq-avatar input[type="radio"]:checked {
+  outline: 3px solid #2780e3;
+  outline-offset: 1px;
+}
+
+.gq-avatar input[type="radio"]:focus-visible {
+  box-shadow: 0 0 0 5px rgba(39, 128, 227, 0.35);
+}
+
+.gq td {
+  vertical-align: middle;
+}
+
+.gq td canvas {
+  width: 33px;
+  aspect-ratio: 66 / 106;
+  border-radius: 4px;
+  background: #d9eef8;
+  cursor: default;
+}
+
+.gq-note {
+  font-size: 0.85rem;
 }

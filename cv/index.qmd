@@ -1,6 +1,9 @@
 ---
 title: "David Yang Shu"
+pagetitle: "Curriculum Vitae"
+description-meta: "Curriculum vitae of David Yang Shu, postdoctoral associate at the MIT Energy Initiative and MIT Chemical Engineering."
 image: "../profile_pic.jpg"
+image-alt: "Portrait of David Yang Shu"
 about:
     template: trestles
     image-width: "1in"
@@ -8,59 +11,58 @@ about:
     links:
       - icon: envelope
         href: mailto:davidshu@mit.edu
+        text: Email
       - icon: linkedin
         href: https://www.linkedin.com/in/shudavid
+        text: LinkedIn
       - icon: google
         href: https://scholar.google.com/citations?user=tWMmxdUAAAAJ&hl=en&oi=ao
+        text: Google Scholar
       - icon: file-text
         href: https://orcid.org/0000-0003-4096-3883
+        text: ORCID
 ---
 
-## Research
+I model and optimize energy and process systems, with a focus on carbon management and life-cycle assessment. I enjoy building open-source tools and supportive teams.
 
-<p><b> MIT Energy Initiative / Department of Chemical Engineering | MIT</b><br>
-Cambridge, MA, USA <br>
-Postdoctoral Associate | <time>2/2025</time> - present <br>
-<i> Technoeconomic and environmental assessment, as well as nonlinear process optimization of point source carbon capture processes. </i>
-</p>
+## Research experience
 
-<p><b> Reliability and Risk Engineering | ETH Zurich</b><br>
-Zurich Switzerland <br>
-Postdoctoral Associate | <time>8/2024</time> - 1/2025  <br> 
-<i> Technoeconomic and environmental life-cycle assessment of strontium-based direct air capture.</i></p>
+**Postdoctoral Associate** | 2/2025 – present\
+MIT Energy Initiative & Department of Chemical Engineering, MIT, Cambridge, MA, USA
 
-<p><b> Energy and Process Systems Engineering | ETH Zurich</b> <br>
-Zurich, Switzerland <br>
-Doctoral Student | <time>5/2020</time> - <time>7/2024</time> <br> 
-Thesis: <a href="https://doi.org/10.3929/ethz-b-000692837"> Design and Operation of Sustainable Net-Zero Energy Systems </a></p>
+- Optimal design of carbon capture processes for part-load operation, funded by the U.S. Department of Energy's HPC4EI program
+- Techno-economic and environmental assessment of decarbonization pathways for hard-to-abate industries
 
-<ul>
- <li> <i> Life-cycle assessment of carbon capture and storage supply chains in the Horizon 2020 project DMX™ Demonstration in Dunkirk and the Swiss demonstrator project DemoUpCARMA</i></li>
- <li> <i> Modeling and mathematical optimization of sector-coupled energy system transition to net-zero considering cost & environmental impacts</i></li>
- <li> <i> Supervision of  Ph.D. students, including the development of their research plans and manuscripts</i></li>
- <li> <i> Coordinator and leader of the carbon capture and storage research team</i></li> 
-</ul>
+**Postdoctoral Researcher** | 8/2024 – 1/2025\
+Reliability and Risk Engineering, ETH Zurich, Switzerland
 
-<p><b> Forschungszentrum Jülich | Energy System Engineering </b><br>
-Jülich, Germany<br>
-Research Assistant | <time>7/2018</time> - <time>04/2020</time> <br>
-<i> Method development for long-term optimal scheduling of industrial energy systems with time-coupling constraints </i></p>
+- Techno-economic and life-cycle assessment of strontium-based direct air capture
 
---- 
+**Carbon Capture and Storage Team Leader** | 1/2023 – 7/2024\
+Energy and Process Systems Engineering, ETH Zurich, Switzerland
 
+- Coordinated the research of a team of 11 researchers and supervised 3 Ph.D. students
+
+**Doctoral Student** | 7/2018 – 8/2024\
+ETH Zurich, Switzerland (from 5/2020) & Forschungszentrum Jülich, Germany (until 5/2020)
+
+- Life-cycle assessment of carbon capture, transport, and storage in the Horizon 2020 project DMX™ Demonstration in Dunkirk and the Swiss demonstration project DemoUpCARMA
+- Optimization of national and European energy system transitions to net-zero emissions
+- Decomposition methods for the long-term operation of industrial energy systems
 
 ## Education
 
-<p><b> RWTH Aachen University | Aachen, Germany  </b><br>
-M.S. Energy Engineering | <time>2016</time> - <time>2018</time> <br>
-<i> Thesis on handling time coupling constraints and variables in operational optimization of renewable energy systems </i></p>
+**Doctorate (Dr. sc.)**, ETH Zurich, Switzerland | 2024\
+Thesis: [Design and Operation of Sustainable Net-Zero Energy Systems](https://doi.org/10.3929/ethz-b-000692837), awarded the ETH Medal
 
-<p><b> University of California, Davis | Davis, CA, USA  </b><br>
-Visiting Scholar | <time>2014</time> - <time>2015</time> <br>
-<i> Research project on nonlinear optimization of industrial pump networks under varying electricity prices</i></p>
+**M.S. Mechanical Engineering**, RWTH Aachen University, Germany | 2016 – 2018\
+With distinction, top 5%
 
-<p><b> RWTH Aachen University | Aachen, Germany  </b><br>
-B.S. Mechanical Engineering | <time>2012</time> - <time>2016</time> <br>
-<i> Thesis on operational flexibility of buildings for providing energy services </i></p>
+**Visiting Scholar**, University of California, Davis, USA | 2014 – 2015
 
----
+**B.S. Mechanical Engineering**, RWTH Aachen University, Germany | 2012 – 2016\
+With distinction, top 0.5%
+
+::: {.bored}
+[`<i class="bi bi-cup-hot" aria-hidden="true"></i>`{=html} Bored?](../game/index.qmd){title="Take a coffee break with Grant Quest"}
+:::

@@ -1,26 +1,43 @@
 ---
 title: "Publications and News"
+description-meta: "Publications, talks, and news by David Yang Shu on carbon capture and storage, life-cycle assessment, and energy systems optimization."
 about:
     template: solana
     links:
       - icon: envelope
         href: mailto:davidshu@mit.edu
+        text: Email
       - icon: linkedin
         href: https://www.linkedin.com/in/shudavid
+        text: LinkedIn
       - icon: google
         href: https://scholar.google.com/citations?user=tWMmxdUAAAAJ&hl=en&oi=ao
+        text: Google Scholar
       - icon: file-text
         href: https://orcid.org/0000-0003-4096-3883
+        text: ORCID
 listing:
+  id: publications
   contents: publications.yaml
   type: grid
   filter-ui: true
-  #categories: true
-  sort: 
+  categories: true
+  sort:
     - "date desc"
   sort-ui: [title, date]
   grid-columns: 2
+  page-size: 100
   max-description-length: 600
   date-format: iso
+  fields: [image, title, categories, description, author, date, credit]
+  field-display-names:
+    credit: "Figure credit"
   image-height: 250px
 ---
+
+:::{#publications}
+:::
+
+::: {.bored}
+[`<i class="bi bi-cup-hot" aria-hidden="true"></i>`{=html} Bored?](../game/index.qmd){title="Take a coffee break with Grant Quest"}
+:::
